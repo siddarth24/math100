@@ -30,6 +30,20 @@
       "watchFor": "Computes $f_{xx}$, $f_{yy}$, $f_{xy}$, and $f_{yx}$, then checks that the mixed partials match."
     }
   ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 3 Lecture 13.3: Partial Derivatives (Derivatives of Multivariable Functions)",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=EkZGBdY0vlg",
+      "note": "Covers second-order and mixed partial derivatives (Clairaut's theorem) in the second half."
+    },
+    {
+      "title": "Partial Derivatives — Multivariable Calculus",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=JAf_aSIJryg",
+      "note": "Worked examples of first-order, second-order, and mixed partial derivatives."
+    }
+  ],
   "staged": true,
   "questions": [
     {

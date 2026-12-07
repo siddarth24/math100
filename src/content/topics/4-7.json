@@ -18,10 +18,10 @@
   },
   "seeIt": [
     {
-      "title": "The Derivative of Trigonometric Functions",
+      "title": "Derivative of Inverse Trig Functions via Implicit Differentiation",
       "creator": "Dr. Trefor Bazett",
-      "url": "https://www.youtube.com/watch?v=QDKj-E-ICPo",
-      "watchFor": "Reviews trigonometric derivatives and right-triangle relationships used in inverse trig differentiation."
+      "url": "https://www.youtube.com/watch?v=fnVMT08u6fU",
+      "watchFor": "Derives d/dx[arcsin x] and d/dx[arctan x] using implicit differentiation and a right triangle."
     },
     {
       "title": "Derivatives of Inverse Trigonometric Functions",
@@ -34,6 +34,20 @@
       "creator": "Organic Chemistry Tutor",
       "url": "https://www.youtube.com/watch?v=Hw6ltuCEtuU",
       "watchFor": "Computes $(f^{-1})'(b) = 1/f'(a)$ after finding the input $a$ with $f(a) = b$."
+    }
+  ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 2 Lecture 6.5: Calculus of Inverse Trigonometric Functions",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=ST3ORfqVYQw",
+      "note": "Watch the first half on inverse trig domains and derivatives; skip the integration examples at the end."
+    },
+    {
+      "title": "Calculus 2 Lecture 6.2: Derivatives of Inverse Functions",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=HnsUNWNYZ28",
+      "note": "Full lecture on the general inverse-function derivative formula (f^{-1})'(b) = 1 / f'(f^{-1}(b))."
     }
   ],
   "staged": true,

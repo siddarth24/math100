@@ -22,13 +22,20 @@
       "creator": "Mathematical Visual Proofs",
       "url": "https://www.youtube.com/watch?v=NYpyk5ICAK0",
       "watchFor": "One-minute visual picture of how riding tangent lines to the x-axis converges to a root."
+    },
+    {
+      "title": "Newton's Method",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=-5e2cULI3H8",
+      "watchFor": "Clear formula derivation and step-by-step root-finding iterations."
     }
   ],
   "slowWalkthrough": [
     {
-      "title": "Newton's Method",
-      "creator": "Tamás Görbe",
-      "url": "https://www.youtube.com/watch?v=VmKw9mXf_tA"
+      "title": "Newton's method (introduction & example)",
+      "creator": "blackpenredpen",
+      "url": "https://www.youtube.com/watch?v=iVOsU4tnouk",
+      "note": "Patient worked examples including setting up f(x) = 0 from an intersection equation."
     }
   ],
   "staged": false,

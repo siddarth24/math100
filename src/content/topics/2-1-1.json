@@ -18,10 +18,16 @@
   },
   "seeIt": [
     {
-      "title": "The Limit of a Function",
+      "title": "Limit Laws | Breaking Up Complicated Limits Into Simpler Ones",
       "creator": "Dr. Trefor Bazett",
-      "url": "https://www.youtube.com/watch?v=fzh-jmeDOvw",
-      "watchFor": "Shows why simplifying a removable hole ($0/0$) leaves the limit equal to the height of the simplified curve."
+      "url": "https://www.youtube.com/watch?v=dY5T7BcQ2Nc",
+      "watchFor": "How to split complicated limits into basic building blocks and when direct substitution works."
+    },
+    {
+      "title": "Calculus 1 - Introduction to Limits",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=YNstP0ESndU",
+      "watchFor": "Step-by-step algebraic techniques for 0/0 limits: factoring, conjugates, and clearing fractions."
     }
   ],
   "slowWalkthrough": [

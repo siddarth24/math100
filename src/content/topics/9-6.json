@@ -18,12 +18,6 @@
   },
   "seeIt": [
     {
-      "title": "Taylor series (Ch. 11 of Essence of Calculus)",
-      "creator": "3Blue1Brown",
-      "url": "https://www.youtube.com/watch?v=3d6DsjIBzJ4",
-      "watchFor": "Shows how the gap between a function and its $n$th Taylor polynomial is controlled by the $(n+1)$st derivative."
-    },
-    {
       "title": "Taylor's Remainder Theorem",
       "creator": "Organic Chemistry Tutor",
       "url": "https://www.youtube.com/watch?v=lY0LzJXTgeo",
@@ -31,6 +25,12 @@
     }
   ],
   "slowWalkthrough": [
+    {
+      "title": "Calculus BC – 10.12 Lagrange Error Bound",
+      "creator": "The Algebros",
+      "url": "https://www.youtube.com/watch?v=gg6FqaiYGD4",
+      "note": "Step-by-step worked examples focused specifically on bounding |R_n(x)| with the Lagrange remainder formula."
+    },
     {
       "title": "Calculus 2 Lecture 9.9: Approximation of Functions by Taylor Polynomials",
       "creator": "Professor Leonard",

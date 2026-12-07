@@ -18,12 +18,6 @@
   },
   "seeIt": [
     {
-      "title": "Concavity & Curve Sketching",
-      "creator": "Dr. Trefor Bazett",
-      "url": "https://www.youtube.com/watch?v=FAj9w06OhH0",
-      "watchFor": "Reviews combining geometric features like symmetry with derivative sign charts."
-    },
-    {
       "title": "Even, Odd, or Neither Functions",
       "creator": "Organic Chemistry Tutor",
       "url": "https://www.youtube.com/watch?v=fKyBOLsqRlo",
@@ -34,6 +28,14 @@
       "creator": "Organic Chemistry Tutor",
       "url": "https://www.youtube.com/watch?v=Vw-RwPBWS8g",
       "watchFor": "Finds the period $2\\pi/|b|$ of $\\sin(bx)$ and $\\cos(bx)$. Tangent repeats every $\\pi$, so $\\tan(bx)$ has period $\\pi/|b|$."
+    }
+  ],
+  "slowWalkthrough": [
+    {
+      "title": "Properties of Functions — Even vs Odd",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=6897XAx3O9Q",
+      "note": "Patient walkthrough of algebraic even/odd tests and graphical symmetry."
     }
   ],
   "staged": true,

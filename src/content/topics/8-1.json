@@ -18,16 +18,24 @@
   },
   "seeIt": [
     {
-      "title": "Minimizing Surface Area Given a Fixed Volume",
+      "title": "Relative and Absolute Maximums and Minimums | Part I",
       "creator": "Dr. Trefor Bazett",
-      "url": "https://www.youtube.com/watch?v=6zqrFILyVbI",
-      "watchFor": "Shows how critical points ($f'(x) = 0$) and domain boundaries identify local and global extrema."
+      "url": "https://www.youtube.com/watch?v=wHDxo5hPA-k",
+      "watchFor": "Clean distinction between local (relative) and global (absolute) extrema and critical points."
     },
     {
-      "title": "Critical Points: Where f'(x) = 0 or Undefined",
-      "creator": "CodeLucky",
-      "url": "https://www.youtube.com/watch?v=QFTctTBCwFw",
-      "watchFor": "Counts sharp corners and cusps, where $f'$ does not exist, as singular points that can still be local maxima or minima."
+      "title": "Extreme Value Theorem",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=Sx2lPZlnWfs",
+      "watchFor": "When a global max and min are guaranteed to exist on a closed interval."
+    }
+  ],
+  "slowWalkthrough": [
+    {
+      "title": "Absolute & Local Minimum and Maximum Values — Critical Numbers",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=VZuJ4bGj2D0",
+      "note": "Full 70-minute worked-example session covering critical numbers, local extrema, and global extrema."
     }
   ],
   "staged": true,

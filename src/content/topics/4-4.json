@@ -18,6 +18,12 @@
   },
   "seeIt": [
     {
+      "title": "Derivative of Logarithmic Functions",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=Dp9sgIvaKPk",
+      "watchFor": "Using d/dx[ln(u)] = u'/u and log laws to simplify before differentiating."
+    },
+    {
       "title": "Logarithmic Differentiation",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=VgurXuuIBbQ",
@@ -26,9 +32,10 @@
   ],
   "slowWalkthrough": [
     {
-      "title": "Introduction to Logarithmic Differentiation",
-      "creator": "Khan Academy",
-      "url": "https://www.youtube.com/watch?v=9z1Dz60mWcQ"
+      "title": "Derivatives of Exponential Functions & Logarithmic Differentiation",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=zmnh448y_ZU",
+      "watchFor": "Full worked-example walkthrough including variable-exponent forms like x^x and x^sin(x)."
     }
   ],
   "staged": true,

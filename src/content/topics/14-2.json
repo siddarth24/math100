@@ -30,6 +30,13 @@
       "watchFor": "Finds which $(x, y)$ pairs are allowed and which output heights actually occur, including a square root."
     }
   ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 3 Lecture 13.1: Intro to Multivariable Functions (Domain, Sketching, Level Curves)",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=nIJQPX5kxp4"
+    }
+  ],
   "staged": true,
   "questions": [
     {

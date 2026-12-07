@@ -36,6 +36,14 @@
       "watchFor": "Uses $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$ for the straight-line distance."
     }
   ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 3 Lecture 11.2: Vectors in 3-D Coordinate System",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=ZAv3bF2GznI",
+      "note": "Watch the first half on 3D coordinate axes, octants, distance in 3D, and equations of spheres."
+    }
+  ],
   "staged": true,
   "questions": [
     {

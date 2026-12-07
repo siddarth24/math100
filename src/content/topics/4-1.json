@@ -18,16 +18,22 @@
   },
   "seeIt": [
     {
+      "title": "Derivative formulas through geometry (Ch. 3 of Essence of Calculus)",
+      "creator": "3Blue1Brown",
+      "url": "https://www.youtube.com/watch?v=S0_qX4VJhMQ",
+      "watchFor": "Visual geometric reasons why the power rule and sum rule work."
+    },
+    {
+      "title": "Visualizing the chain rule and product rule (Ch. 4 of Essence of Calculus)",
+      "creator": "3Blue1Brown",
+      "url": "https://www.youtube.com/watch?v=YG15m2VwSjA",
+      "watchFor": "Area-based intuition for why (fg)' = f'g + fg' instead of f'g'."
+    },
+    {
       "title": "The Product and Quotient Rules",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=O6m9rtIGxUM",
-      "watchFor": "Walks through why product and quotient derivatives take their two-term forms."
-    },
-    {
-      "title": "Power, Constant Multiple, and Sum & Difference Derivative Rules",
-      "creator": "Math with Dr. Claire",
-      "url": "https://www.youtube.com/watch?v=tcJM-hbBdiU",
-      "watchFor": "States the power, constant-multiple, and sum rules that the product and quotient lecture uses without proving."
+      "watchFor": "Worked examples of both the product rule and the quotient rule."
     }
   ],
   "slowWalkthrough": [

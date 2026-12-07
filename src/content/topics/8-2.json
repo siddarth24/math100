@@ -18,10 +18,18 @@
   },
   "seeIt": [
     {
-      "title": "Minimizing Surface Area Given a Fixed Volume",
-      "creator": "Dr. Trefor Bazett",
-      "url": "https://www.youtube.com/watch?v=6zqrFILyVbI",
-      "watchFor": "Demonstrates finding global extrema by comparing critical points against interval endpoints."
+      "title": "Finding Absolute Maximum and Minimum Values — Absolute Extrema",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=3wrXDw5ETh4",
+      "watchFor": "The Closed Interval Method: find critical points inside [a, b], then compare f(x) at critical points and endpoints."
+    }
+  ],
+  "slowWalkthrough": [
+    {
+      "title": "Absolute & Local Minimum and Maximum Values — Critical Numbers",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=VZuJ4bGj2D0",
+      "note": "Extended practice with closed-interval global extrema problems."
     }
   ],
   "staged": true,

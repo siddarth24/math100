@@ -30,6 +30,14 @@
       "watchFor": "Classifies a point where $f_x = f_y = 0$ with $D = f_{xx}f_{yy} - (f_{xy})^2$: positive $D$ is a peak or a bowl, negative $D$ is a saddle."
     }
   ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 3 Lecture 13.8: Finding Extrema of Functions of 2 Variables (Max and Min)",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=kPL28zgEFk8",
+      "note": "Full lecture on critical points, the second-derivative discriminant D, and saddle points."
+    }
+  ],
   "staged": true,
   "questions": [
     {

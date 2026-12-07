@@ -30,6 +30,14 @@
       "watchFor": "Compares the interior critical points with the values along each edge of a closed rectangle, including the corners."
     }
   ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 3 Lecture 13.8: Finding Extrema of Functions of 2 Variables (Max and Min)",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=kPL28zgEFk8",
+      "note": "Includes full boundary-checking examples for absolute extrema on closed bounded regions."
+    }
+  ],
   "staged": true,
   "questions": [
     {

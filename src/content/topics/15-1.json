@@ -30,6 +30,13 @@
       "watchFor": "Differentiates $F(x, y, z) = 0$ with respect to $x$ and with respect to $y$, holding the other input fixed, then solves for $\\partial z/\\partial x$ and $\\partial z/\\partial y$."
     }
   ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 3 Lecture 13.3: Partial Derivatives (Derivatives of Multivariable Functions)",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=EkZGBdY0vlg"
+    }
+  ],
   "staged": true,
   "questions": [
     {

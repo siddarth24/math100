@@ -18,10 +18,35 @@
   },
   "seeIt": [
     {
+      "title": "Lagrange multipliers, using tangency to solve constrained optimization",
+      "creator": "Khan Academy",
+      "url": "https://www.youtube.com/watch?v=yuqB-d5MjZA",
+      "watchFor": "Grant Sanderson's visual intuition for why the level curves are tangent and grad f = lambda grad g."
+    },
+    {
+      "title": "Lagrange Multipliers | Geometric Meaning & Full Example",
+      "creator": "Dr. Trefor Bazett",
+      "url": "https://www.youtube.com/watch?v=8mjcnxGMwFo",
+      "watchFor": "Connects the geometric gradient picture directly to a complete algebraic solution."
+    },
+    {
       "title": "Understanding Lagrange Multipliers Visually",
       "creator": "Serpentine Integral",
       "url": "https://www.youtube.com/watch?v=5A39Ht9Wcu0",
       "watchFor": "Shows visually why the highest and lowest values of $f(x, y)$ along a constraint curve $g(x, y) = k$ occur where their level curves are tangent ($\\nabla f = \\lambda \\nabla g$)."
+    }
+  ],
+  "slowWalkthrough": [
+    {
+      "title": "Calculus 3 Lecture 13.9: Constrained Optimization with LaGrange Multipliers",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=nUfYR5FBGZc"
+    },
+    {
+      "title": "Lagrange Multipliers",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=5-CUqogfPLY",
+      "note": "Focused worked-examples walkthrough for exam-style constrained optimization."
     }
   ],
   "staged": true,

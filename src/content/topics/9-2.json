@@ -26,9 +26,10 @@
   ],
   "slowWalkthrough": [
     {
-      "title": "Calculus 2 Lecture 9.9: Approximation of Functions by Taylor Polynomials",
-      "creator": "Professor Leonard",
-      "url": "https://www.youtube.com/watch?v=RbreIk02B3c"
+      "title": "Linear Approximation, Differentials, Tangent Line, Linearization",
+      "creator": "Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/watch?v=FIbpibkywmk",
+      "note": "Dedicated Calc 1 walkthrough of tangent-line approximations and estimating values near a base point."
     }
   ],
   "staged": true,
