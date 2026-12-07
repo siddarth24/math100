@@ -4,7 +4,7 @@
   "title": "Lagrange multipliers",
   "shortTitle": "Lagrange multipliers",
   "group": "flavour-c-multivariable",
-  "order": 44,
+  "order": 45,
   "flavour": "C",
   "goal": "Find the best value of $f(x, y)$ when you are forced to stay on a fixed constraint path $g(x, y) = k$ (like a fixed budget) using Lagrange multipliers: $f_x = \\lambda g_x$, $f_y = \\lambda g_y$, and $g(x, y) = k$.",
   "beforeThis": {

@@ -4,7 +4,7 @@
   "title": "Three-dimensional coordinate systems",
   "shortTitle": "3D coordinates",
   "group": "flavour-c-multivariable",
-  "order": 38,
+  "order": 39,
   "flavour": "C",
   "goal": "Get comfortable plotting points $(x, y, z)$, planes, spheres, and distances in 3D space before we start doing calculus on 3D surfaces.",
   "beforeThis": {

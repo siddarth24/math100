@@ -4,7 +4,7 @@
   "title": "Qualitative methods for single differential equations",
   "shortTitle": "Qualitative DEs",
   "group": "flavour-b-models",
-  "order": 36,
+  "order": 37,
   "flavour": "B",
   "goal": "Predict the long-run fate of a biological population or chemical concentration $\\frac{\\mathrm{d}y}{\\mathrm{d}t} = f(y)$ by plotting $\\frac{\\mathrm{d}y}{\\mathrm{d}t}$ vs. $y$ and checking which equilibria pull solutions in.",
   "beforeThis": {

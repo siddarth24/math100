@@ -252,6 +252,15 @@ const tocItems: TocItem[] = [
     (function () {
       const PREFIX = 'math100_check_';
       const checkboxes = document.querySelectorAll('.problem-checkbox[data-check-id]');
+      const clearBtn = document.getElementById('clear-topic-checks');
+
+      function syncClearButton() {
+        if (!(clearBtn instanceof HTMLButtonElement)) return;
+        const anyChecked = Array.from(checkboxes).some(
+          (cb) => cb instanceof HTMLInputElement && cb.checked
+        );
+        clearBtn.disabled = !anyChecked;
+      }
 
       checkboxes.forEach((cb) => {
         if (!(cb instanceof HTMLInputElement)) return;
@@ -269,11 +278,13 @@ const tocItems: TocItem[] = [
               localStorage.removeItem(PREFIX + id);
             }
           } catch (e) {}
+          syncClearButton();
           window.dispatchEvent(new CustomEvent('math100:checks-updated'));
         });
       });
 
-      const clearBtn = document.getElementById('clear-topic-checks');
+      syncClearButton();
+
       if (clearBtn) {
         clearBtn.addEventListener('click', () => {
           checkboxes.forEach((cb) => {
@@ -286,6 +297,7 @@ const tocItems: TocItem[] = [
               } catch (e) {}
             }
           });
+          syncClearButton();
           window.dispatchEvent(new CustomEvent('math100:checks-updated'));
         });
       }

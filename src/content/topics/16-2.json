@@ -4,7 +4,7 @@
   "title": "Absolute minima and maxima",
   "shortTitle": "2D absolute extrema",
   "group": "flavour-c-multivariable",
-  "order": 43,
+  "order": 44,
   "flavour": "C",
   "goal": "Find the absolute highest and lowest heights of $f(x, y)$ on a closed region (like a rectangle or disk) by checking both interior flat spots and the outer boundary edges.",
   "beforeThis": {

@@ -173,7 +173,7 @@ export const NAV_GROUPS: NavGroup[] = [
   {
     id: 'slope-fields',
     stepNumber: 11,
-    title: 'Slope fields',
+    title: 'Slope fields & Euler’s method',
     flavour: 'AB',
     howToRead: {
       title: 'The intuition: following the current in a river',
@@ -181,7 +181,8 @@ export const NAV_GROUPS: NavGroup[] = [
       cueWords: [
         '<strong>"Match a differential equation to its slope field"</strong> → hunt for where the dashes are completely flat (where $\\dfrac{\\mathrm{d}y}{\\mathrm{d}t} = 0$), where they tilt uphill ($+$) vs. downhill ($-$), and whether rows or columns all share the same tilt.',
         '<strong>"Sketch the solution passing through $(t_0, y_0)$"</strong> → put a dot at $(t_0, y_0)$ and draw a smooth curve that goes with the flow of the dashes. Never cross a flat horizontal steady-state line!',
-        '<strong>"What happens to $y(t)$ as $t \\to \\infty$?"</strong> → follow the current to the right starting from your initial height $y(0)$ and see which horizontal steady-state height it settles into (or if it shoots off to $\\pm\\infty$).'
+        '<strong>"What happens to $y(t)$ as $t \\to \\infty$?"</strong> → follow the current to the right starting from your initial height $y(0)$ and see which horizontal steady-state height it settles into (or if it shoots off to $\\pm\\infty$).',
+        '<strong>"Use Euler\'s method with $n$ steps (or step size $\\Delta t$)"</strong> → find $\\Delta t = \\dfrac{t_{\\text{end}} - t_0}{n}$ if not given, then repeat $y_{k+1} = y_k + f(t_k, y_k)\\,\\Delta t$ and $t_{k+1} = t_k + \\Delta t$ one step at a time.'
       ]
     }
   },

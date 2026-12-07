@@ -4,7 +4,7 @@
   "title": "Higher order partial derivatives",
   "shortTitle": "Higher partials",
   "group": "flavour-c-multivariable",
-  "order": 41,
+  "order": 42,
   "flavour": "C",
   "goal": "Take second partial derivatives ($f_{xx}, f_{xy}, f_{yx}, f_{yy}$) to measure how a 3D surface bends, and use the shortcut that mixed partials match ($f_{xy} = f_{yx}$).",
   "beforeThis": {

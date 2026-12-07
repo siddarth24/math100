@@ -4,7 +4,7 @@
   "title": "Local maximum and minimum values",
   "shortTitle": "2D local extrema",
   "group": "flavour-c-multivariable",
-  "order": 42,
+  "order": 43,
   "flavour": "C",
   "goal": "Find flat spots on a 3D surface where $f_x = 0$ and $f_y = 0$ at the same time, then use the second-derivative test $D = f_{xx}f_{yy} - (f_{xy})^2$ to tell peaks, bowls, and mountain passes (saddles) apart.",
   "beforeThis": {

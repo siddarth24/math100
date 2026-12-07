@@ -4,7 +4,7 @@
   "title": "Other biological and chemical models",
   "shortTitle": "Bio & chem models",
   "group": "flavour-b-models",
-  "order": 37,
+  "order": 38,
   "flavour": "B",
   "goal": "Read multi-species biological and chemical equations term by term, and use a fixed total (conservation law) to turn two linked differential equations into one.",
   "beforeThis": {

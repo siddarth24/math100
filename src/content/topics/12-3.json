@@ -1,0 +1,96 @@
+{
+  "slug": "12-3",
+  "section": "12.3",
+  "title": "Euler’s method",
+  "shortTitle": "Euler’s method",
+  "group": "slope-fields",
+  "order": 36,
+  "flavour": "AB",
+  "goal": "Approximate a differential equation's solution curve numerically by taking small straight-line tangent steps: $y_{n+1} = y_n + f(t_n, y_n)\\,\\Delta t$ and $t_{n+1} = t_n + \\Delta t$.",
+  "beforeThis": {
+    "skill": "Euler's method is just linear approximation repeated in small steps: compute the current slope $f(t_n, y_n)$, multiply by step size $\\Delta t$, add that rise to $y_n$, and advance $t_n$ by $\\Delta t$.",
+    "links": [
+      {
+        "label": "Precalculus: Equations of lines and slope",
+        "href": "/precalculus#lines"
+      }
+    ]
+  },
+  "seeIt": [
+    {
+      "title": "Euler's Method (introduction & example)",
+      "creator": "blackpenredpen",
+      "url": "https://www.youtube.com/watch?v=Pm_JWX6DI1I",
+      "watchFor": "Walks step-by-step through building an $(x_n, y_n)$ table using $y_{n+1} = y_n + m_n \\Delta x$."
+    }
+  ],
+  "slowWalkthrough": [
+    {
+      "title": "Introduction to Euler's Method (Differential Equations 41)",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=LV619RQ5rp4"
+    },
+    {
+      "title": "Using Euler's Method (Differential Equations 42)",
+      "creator": "Professor Leonard",
+      "url": "https://www.youtube.com/watch?v=6iBJnrAmpe0"
+    }
+  ],
+  "staged": false,
+  "questions": [
+    {
+      "id": "12.3-q2",
+      "number": 2,
+      "half": "harder",
+      "asking": "Step from $x = 0$ to $x = 0.5$ with $h = 0.1$ ($5$ steps) for both $\\mathrm{d}y/\\mathrm{d}x = y$ and $\\mathrm{d}y/\\mathrm{d}x = -y$, then compare each $y(0.5)$ estimate against the exact exponential solution to find the error.",
+      "statement": "<p><strong>Comparing approximate and true solutions.</strong> For this question, you may use a calculator.</p><ol type=\"a\"><li>Use Euler’s method to find an approximate solution to the differential equation $$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = y$$ with $y(0) = 1$. Use a step size $h = 0.1$ and find the values of $y$ up to $x = 0.5$. Compare the value you have calculated for $y(0.5)$ using Euler’s method with the true solution of this differential equation. What is the error i.e. the difference between the true solution and the approximation?</li><li>Now use Euler’s method on the differential equation $$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = -y$$ with $y(0) = 1$. Use a step size $h = 0.1$ again and find the values of $y$ up to $x = 0.5$. Compare the value you have calculated for $y(0.5)$ using Euler’s method with the true solution of this differential equation. What is the error this time?</li></ol>",
+      "stage": null,
+      "oldExam": false
+    },
+    {
+      "id": "12.3-q4",
+      "number": 4,
+      "half": "harder",
+      "asking": "Run Euler's method from $t = 0$ to $t = 0.5$ three separate times—with $1$ step ($\\Delta t = 0.5$), $2$ steps ($\\Delta t = 0.25$), and $5$ steps ($\\Delta t = 0.1$)—and see how the estimate of $y(0.5)$ settles.",
+      "statement": "<p>Approximate $y(0.5)$ if $y(t)$ satisfies the differential equation</p>$$\\frac{\\mathrm{d}y}{\\mathrm{d}t} = \\frac{y^2 - 1}{y^2 + 1}$$<p>and the initial condition $y(0) = 0$ using a (simple) calculator or a spreadsheet, and the following step sizes in Euler’s method.</p><ul><li>Approximate $y(0.5)$ using $\\Delta t = 0.5$.</li><li>Approximate $y(0.5)$ using $\\Delta t = 0.25$.</li><li>Approximate $y(0.5)$ using $\\Delta t = 0.1$.</li></ul>",
+      "stage": null,
+      "oldExam": false
+    },
+    {
+      "id": "12.3-q5",
+      "number": 5,
+      "half": "first",
+      "asking": "Divide the interval from $t = 0$ to $t = 0.03$ into $3$ equal steps ($\\Delta t = 0.01$) and compute $y_1, y_2, y_3$ using $\\mathrm{d}y/\\mathrm{d}t = y - t$.",
+      "statement": "<p>Given the initial-value problem</p>$$\\frac{\\mathrm{d}y}{\\mathrm{d}t} = y - t, \\qquad y(0) = 0$$<p>use Euler’s method with three steps to approximate $y(0.03)$.</p>",
+      "stage": null,
+      "oldExam": false
+    },
+    {
+      "id": "12.3-q8",
+      "number": 8,
+      "half": "first",
+      "asking": "Take $2$ equal steps of size $\\Delta t = 0.5$ from $t = 0$ to $t = 1$ using slope $\\sqrt{t}$ at each step.",
+      "statement": "<p>Given the initial-value problem</p>$$\\frac{\\mathrm{d}y}{\\mathrm{d}t} = \\sqrt{t}, \\qquad y(0) = 0$$<p>use Euler’s method with two steps to approximate $y(1)$.</p>",
+      "stage": null,
+      "oldExam": false
+    },
+    {
+      "id": "12.3-q9",
+      "number": 9,
+      "half": "first",
+      "asking": "Take $2$ equal steps of size $\\Delta t = 0.5$ starting from $y(0) = 0$ using slope $\\sqrt{y}$, and notice what happens when the starting slope is $0$.",
+      "statement": "<p>Given the initial-value problem</p>$$\\frac{\\mathrm{d}y}{\\mathrm{d}t} = \\sqrt{y}, \\qquad y(0) = 0$$<p>use Euler’s method with two steps to approximate $y(1)$.</p>",
+      "stage": null,
+      "oldExam": false
+    },
+    {
+      "id": "12.3-q10",
+      "number": 10,
+      "half": "first",
+      "asking": "Take $2$ equal steps of size $\\Delta t = 0.5$ from $t = 2$ to $t = 3$ starting at $y(2) = 1$, computing the new slope $\\sqrt{y_n}$ at each step.",
+      "statement": "<p>Given the initial-value problem</p>$$\\frac{\\mathrm{d}y}{\\mathrm{d}t} = \\sqrt{y}, \\qquad y(2) = 1$$<p>use Euler’s method with two steps to approximate $y(3)$.</p>",
+      "stage": null,
+      "oldExam": false
+    }
+  ]
+}

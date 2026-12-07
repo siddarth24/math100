@@ -73,8 +73,8 @@ const tocItems: TocItem[] = [
       About <strong>70% of the course (Chapters 2 through 9.5) is identical for everyone.</strong> Your section's "flavour" only decides the application topics at the end of the term:
     </p>
     <ul>
-      <li><strong>Flavour A:</strong> Physical sciences and engineering (adds Taylor error bounds, Newton's method, differential equations, and slope fields).</li>
-      <li><strong>Flavour B:</strong> Life sciences (adds biological asymptotes, Newton's method, differential equations, slope fields, and biological phase-line models).</li>
+      <li><strong>Flavour A:</strong> Physical sciences and engineering (adds Taylor error bounds, Newton's method, differential equations, slope fields, and Euler's method).</li>
+      <li><strong>Flavour B:</strong> Life sciences (adds biological asymptotes, Newton's method, differential equations, slope fields, Euler's method, and biological phase-line models).</li>
       <li><strong>Flavour C:</strong> Commerce and social sciences (adds 3D surfaces, partial derivatives, and multivariable optimization with Lagrange multipliers).</li>
     </ul>
     <p>
@@ -248,6 +248,7 @@ Guide me slowly:
       try {
         await navigator.clipboard.writeText(text);
         button.textContent = 'Copied';
+        button.dataset.copied = 'true';
       } catch {
         const range = document.createRange();
         range.selectNodeContents(source);
@@ -258,6 +259,7 @@ Guide me slowly:
       }
       window.setTimeout(() => {
         button.textContent = label;
+        delete button.dataset.copied;
       }, 1500);
     });
   </script>

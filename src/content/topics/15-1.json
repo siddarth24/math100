@@ -4,7 +4,7 @@
   "title": "Partial derivatives",
   "shortTitle": "Partial derivatives",
   "group": "flavour-c-multivariable",
-  "order": 40,
+  "order": 41,
   "flavour": "C",
   "goal": "Find partial derivatives $f_x$ and $f_y$: measure how steep a 3D surface is in the $x$-direction while freezing $y$ as a constant (and vice versa).",
   "beforeThis": {

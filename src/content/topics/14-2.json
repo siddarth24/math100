@@ -4,7 +4,7 @@
   "title": "Functions of several variables",
   "shortTitle": "Multivariable functions",
   "group": "flavour-c-multivariable",
-  "order": 39,
+  "order": 40,
   "flavour": "C",
   "goal": "Picture a two-variable function $z = f(x, y)$ as a 3D landscape height above an $(x, y)$ map, and find which $(x, y)$ inputs are allowed (domain) and which heights $z$ come out (range).",
   "beforeThis": {
