@@ -35,8 +35,8 @@ const harderHalfCount = d.questions.filter((q) => q.half === 'harder').length;
 const allCheckIds = d.questions.map((q) => q.id).join(',');
 
 const tocItems: TocItem[] = [
+  { id: 'prep-and-videos', label: 'Watch & prepare' },
   { id: 'how-to-read-heading', label: 'How to read questions' },
-  { id: 'prep-and-videos', label: 'Videos & preparation' },
   { id: 'practice-problems', label: `Practice (${d.questions.length})` },
   ...stages
     .filter((g) => g.stage !== null)
@@ -54,6 +54,85 @@ const tocItems: TocItem[] = [
     <p class="topic-goal" set:html={renderMathText(d.goal)} />
   </header>
 
+  <section class="study-path" id="prep-and-videos" aria-labelledby="study-path-heading">
+    <div class="study-path-header">
+      <h2 id="study-path-heading" class="study-path-heading">Watch &amp; prepare</h2>
+      <p class="study-path-intro">
+        Watch one short video to get the idea, then jump straight into Stage 1 practice. Only open the full lecture if you’re still stuck.
+      </p>
+    </div>
+
+    <details class="prep-disclosure before-this-details">
+      <summary class="prep-disclosure-summary before-this-summary">
+        <span class="prep-disclosure-title">Need a quick refresher first?</span>
+        <span class="prep-disclosure-hint">Precalculus &amp; setup</span>
+      </summary>
+      <div class="prep-disclosure-body before-this-body">
+        <p set:html={renderMathText(d.beforeThis.skill)} />
+        {
+          d.beforeThis.links.length > 0 && (
+            <ul class="before-this-links">
+              {d.beforeThis.links.map((link) => (
+                <li>
+                  <a href={withBase(link.href)}>{link.label}</a>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </div>
+    </details>
+
+    <div class="study-track">
+      <div class="study-track-head">
+        <h3 class="study-track-title">Start here: Quick intuition</h3>
+        <span class="study-track-meta">5–15 min · pick one, then try Stage 1</span>
+      </div>
+      <div class="video-grid" data-count={d.seeIt.length}>
+        {
+          d.seeIt.map((v) => (
+            <VideoEmbed
+              url={v.url}
+              creator={v.creator}
+              title={v.title}
+              note={v.note}
+              watchFor={v.watchFor}
+            />
+          ))
+        }
+      </div>
+    </div>
+
+    {
+      d.slowWalkthrough && d.slowWalkthrough.length > 0 && (
+        <details class="prep-disclosure">
+          <summary class="prep-disclosure-summary">
+            <span class="prep-disclosure-title">
+              Still stuck? Watch a full lecture ({d.slowWalkthrough.length} {d.slowWalkthrough.length === 1 ? 'video' : 'videos'})
+            </span>
+            <span class="prep-disclosure-hint">30–90 min · step-by-step worked examples</span>
+          </summary>
+          <div class="prep-disclosure-body">
+            <p class="study-track-note">
+              Best if you missed class or want every algebra step worked out slowly — skip straight to the examples you need.
+            </p>
+            <div class="video-grid" data-count={d.slowWalkthrough.length}>
+              {d.slowWalkthrough.map((v) => (
+                <VideoEmbed
+                  url={v.url}
+                  creator={v.creator}
+                  title={v.title}
+                  note={v.note}
+                  watchFor={v.watchFor}
+                />
+              ))}
+            </div>
+          </div>
+        </details>
+      )
+    }
+  </section>
+
   <section class="how-to-read-block" aria-labelledby="how-to-read-heading">
     <h2 id="how-to-read-heading" class="how-to-read-title">{group.howToRead.title}</h2>
     <p set:html={renderMathText(group.howToRead.body)} />
@@ -67,70 +146,6 @@ const tocItems: TocItem[] = [
       )
     }
   </section>
-
-  <div class="prep-ledger" id="prep-and-videos" role="region" aria-label="Topic preparation and video links">
-    <div class="prep-row">
-      <div class="prep-label">Foundation</div>
-      <div class="prep-content">
-        <details class="before-this-details">
-          <summary class="before-this-summary">Before this (precalculus &amp; setup)</summary>
-          <div class="before-this-body">
-            <p set:html={renderMathText(d.beforeThis.skill)} />
-            {
-              d.beforeThis.links.length > 0 && (
-                <ul class="before-this-links">
-                  {d.beforeThis.links.map((link) => (
-                    <li>
-                      <a href={withBase(link.href)}>{link.label}</a>
-                    </li>
-                  ))}
-                </ul>
-              )
-            }
-          </div>
-        </details>
-      </div>
-    </div>
-
-    <div class="prep-row">
-      <div class="prep-label">See it</div>
-      <div class="prep-content">
-        <div class="video-grid">
-          {
-            d.seeIt.map((v) => (
-              <VideoEmbed
-                url={v.url}
-                creator={v.creator}
-                title={v.title}
-                note={v.note}
-                watchFor={v.watchFor}
-              />
-            ))
-          }
-        </div>
-      </div>
-    </div>
-
-    {
-      d.slowWalkthrough && d.slowWalkthrough.length > 0 && (
-        <div class="prep-row">
-          <div class="prep-label">Full lecture</div>
-          <div class="prep-content">
-            <div class="video-grid">
-              {d.slowWalkthrough.map((v) => (
-                <VideoEmbed
-                  url={v.url}
-                  creator={v.creator}
-                  title={v.title}
-                  watchFor={v.watchFor}
-                />
-              ))}
-            </div>
-          </div>
-        </div>
-      )
-    }
-  </div>
 
   <div class="practice-header" id="practice-problems">
     <div class="practice-header-title-group">

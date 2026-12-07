@@ -71,24 +71,30 @@ const startLabel = formatStart(startSeconds);
           <polygon points="19,10 19,24 32,17" class="yt-badge-triangle" />
         </svg>
       </span>
-      <span class="yt-thumb-caption">
-        <span class="yt-thumb-creator">{creator}</span>
-        {startLabel && <span class="yt-thumb-time">Starts at {startLabel}</span>}
-      </span>
+      {
+        startLabel && (
+          <span class="yt-thumb-caption">
+            <span class="yt-thumb-time">Starts at {startLabel}</span>
+          </span>
+        )
+      }
     </button>
   </div>
 
   <div class="yt-meta">
+    <span class="video-creator">{creator}</span>
     <div class="yt-title-line">
-      {note && <strong class="video-role-note">{note}: </strong>}
-      <a href={url} class="video-link">
-        {creator} — {title}
-      </a>
+      <a href={url} class="video-link">{title}</a>
       {durationNote && <span class="video-duration-note"> ({durationNote})</span>}
     </div>
     {
       watchFor && (
         <p class="video-watch-for" set:html={renderMathText(watchFor)} />
+      )
+    }
+    {
+      note && (
+        <p class="video-note" set:html={renderMathText(note)} />
       )
     }
   </div>
