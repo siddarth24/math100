@@ -129,6 +129,33 @@
       "asking": "Write a general formula for the derivative of $[f(x)]^{g(x)}$ in terms of $f(x)$, $f'(x)$, $g(x)$, and $g'(x)$.",
       "statement": "<p>Let $f(x)$ and $g(x)$ be differentiable functions, with $f(x) > 0$. Evaluate $\\dfrac{\\mathrm{d}}{\\mathrm{d}x}\\left\\{[f(x)]^{g(x)}\\right\\}$.</p>",
       "oldExam": false
+    },
+    {
+      "id": "4.4-q20",
+      "number": 20,
+      "stage": 2,
+      "half": "first",
+      "asking": "Take $\\ln$ of both sides to get $\\ln y = x^4 \\ln x$, differentiate implicitly using the product rule, then multiply through by $y = x^{x^4}$.",
+      "statement": "<p>Differentiate $y = x^{x^4}$ with respect to $x$. Give your answer as a function of $x$ only (not $y$).</p>",
+      "oldExam": true
+    },
+    {
+      "id": "4.4-q21",
+      "number": 21,
+      "stage": 2,
+      "half": "harder",
+      "asking": "Take $\\ln$ of both sides to get $\\ln y = \\arctan(x^5)\\ln x$, differentiate with the product and chain rules, then multiply by $y$.",
+      "statement": "<p>Find the derivative of $y = x^{\\arctan(x^5)}$ with respect to $x$, giving your answer in terms of $x$ only.</p>",
+      "oldExam": true
+    },
+    {
+      "id": "4.4-q22",
+      "number": 22,
+      "stage": 2,
+      "half": "harder",
+      "asking": "Use logarithmic differentiation to find $f'(-4)$, write the tangent line at $(-4, f(-4))$, and set $y = 0$ to find the $x$-intercept.",
+      "statement": "<p>Let $f(x) = (x + 5)^x$ for $x > -5$. At what $x$-value does the tangent line to $y = f(x)$ at $x = -4$ intersect the $x$-axis?</p>",
+      "oldExam": true
     }
   ]
 }

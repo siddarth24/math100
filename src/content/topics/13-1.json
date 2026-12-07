@@ -65,6 +65,24 @@
       "statement": "<p><strong>Cubical crystal.</strong> A crystal grows inside a medium in a cubical shape with side length $x$ and volume $V$. The rate of change of the volume is given by</p>$$\\frac{\\mathrm{d}V}{\\mathrm{d}t} = kx^2(V_0 - V)$$<p>where $k$ and $V_0$ are positive constants.</p><ol type=\"a\"><li>Rewrite this as a differential equation for $\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}$.</li><li>Suppose that the crystal grows from a very small “seed.” Show that its growth rate continually decreases.</li><li>What happens to the size of the crystal after a very long time?</li><li>What is its volume when $x$ is growing at half its initial rate, assuming the initial value of $x$ is close to $0$?</li></ol>",
       "stage": null,
       "oldExam": false
+    },
+    {
+      "id": "13.1-q4",
+      "number": 4,
+      "stage": null,
+      "half": "first",
+      "asking": "Set $-y(y - 2)(y - 10) = 0$ for the three steady states, test the sign of $\\mathrm{d}y/\\mathrm{d}t$ on each interval, and follow the arrows from each starting value.",
+      "statement": "<p>Consider the autonomous differential equation $\\dfrac{\\mathrm{d}y}{\\mathrm{d}t} = -y(y - 2)(y - 10)$.</p><ol type=\"a\"><li>Draw the phase line, clearly indicating all steady states, the direction of flow on each interval, and whether each steady state is stable or unstable.</li><li>Using your phase line, describe what happens to $y(t)$ in the long run if $y(0) = 1$, if $y(0) = 5$, and if $y(0) = 12$.</li></ol>",
+      "oldExam": true
+    },
+    {
+      "id": "13.1-q5",
+      "number": 5,
+      "stage": null,
+      "half": "harder",
+      "asking": "Find the steady states $P = 0, 3, 10$, check the sign of $\\mathrm{d}P/\\mathrm{d}t$ on $(0, 3)$, $(3, 10)$, and $(10, \\infty)$, and interpret $P = 3$ as the extinction threshold (Allee threshold).",
+      "statement": "<p>A bird species has difficulty finding mates when its population is too small. Let $P(t)$ be the population (in thousands) at time $t$ (in years), satisfying</p>$$\\frac{\\mathrm{d}P}{\\mathrm{d}t} = 0.002\\,P\\left(1 - \\frac{P}{10}\\right)\\left(\\frac{P}{3} - 1\\right), \\qquad P \\ge 0.$$<ol type=\"a\"><li>Draw a phase line for $P \\ge 0$, marking all steady states, flow arrows, and whether each steady state is stable or unstable.</li><li>Describe what happens to the population in the long run if $P(0) = 1$, if $P(0) = 4$, and if $P(0) = 12$.</li><li>Explain in words the biological meaning of the steady state $P = 3$.</li></ol>",
+      "oldExam": true
     }
   ]
 }

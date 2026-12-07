@@ -47,6 +47,24 @@
         }
       ],
       "oldExam": false
+    },
+    {
+      "id": "3.4-q2",
+      "number": 2,
+      "stage": 1,
+      "half": "first",
+      "asking": "Differentiate three times term by term (using the chain rule on $e^{2x}$), then solve the inequality $f''(x) > 0$.",
+      "statement": "<p>Compute $f'(x)$, $f''(x)$, and $f'''(x)$ for $f(x) = x^4 - 6x^2 + e^{2x}$, and determine where $f''(x) > 0$.</p>",
+      "oldExam": false
+    },
+    {
+      "id": "3.4-q3",
+      "number": 3,
+      "stage": 2,
+      "half": "harder",
+      "asking": "Use $f' > 0$ and $f'' > 0$ to see why $f(x)$ cannot level off as $x \\to +\\infty$, then test examples like $e^x$ versus $e^x + x$ as $x \\to -\\infty$.",
+      "statement": "<p>Let $f(x)$ be a function with $f'(x) > 0$ and $f''(x) > 0$ for all real $x$. What is the maximum number of horizontal asymptotes that $f(x)$ can have? What is the minimum number? Justify your answers carefully.</p>",
+      "oldExam": true
     }
   ]
 }

@@ -94,24 +94,6 @@
       "oldExam": true
     },
     {
-      "id": "2.1.1-q18",
-      "number": 18,
-      "stage": 2,
-      "half": "first",
-      "asking": "Factor out the $(x + 3)$ term causing $0/0$ in the top and bottom, cancel it, and then plug in $x = -3$.",
-      "statement": "<p>Evaluate $\\lim_{x \\to -3} \\frac{x^2 - 9}{x + 3}$.</p>",
-      "oldExam": true
-    },
-    {
-      "id": "2.1.1-q23",
-      "number": 23,
-      "stage": 2,
-      "half": "first",
-      "asking": "Find the numerical limit as $x$ approaches $0$ when $-x^2$ multiplies an oscillating cosine term.",
-      "statement": "<p>Evaluate $\\lim_{x \\to 0} -x^2 \\cos\\left(\\frac{3}{x}\\right)$.</p>",
-      "oldExam": false
-    },
-    {
       "id": "2.1.1-q24",
       "number": 24,
       "stage": 2,
@@ -139,30 +121,12 @@
       "oldExam": true
     },
     {
-      "id": "2.1.1-q36",
-      "number": 36,
-      "stage": 2,
-      "half": "first",
-      "asking": "Check if the expression involving $|x|/x$ approaches a single number as $x \\to 0$ from both sides.",
-      "statement": "<p>Evaluate $\\lim_{x \\to 0} \\left(3 + \\frac{|x|}{x}\\right)$.</p>",
-      "oldExam": false
-    },
-    {
       "id": "2.1.1-q37",
       "number": 37,
       "stage": 2,
       "half": "first",
       "asking": "Check if the quotient involving $|3d + 12|$ approaches a single number as $d \\to -4$ from both sides.",
       "statement": "<p>Evaluate $\\lim_{d \\to -4} \\frac{|3d + 12|}{d + 4}$.</p>",
-      "oldExam": false
-    },
-    {
-      "id": "2.1.1-q38",
-      "number": 38,
-      "stage": 2,
-      "half": "first",
-      "asking": "Plug in $x = 0$ directly—check whether $|x| + 2$ is $0$ at $x = 0$ before trying to cancel anything.",
-      "statement": "<p>Evaluate $\\lim_{x \\to 0} \\frac{5x - 9}{|x| + 2}$.</p>",
       "oldExam": false
     },
     {
@@ -191,15 +155,6 @@
       "asking": "Rationalize the denominator using its conjugate so the $(t - 1)$ zero-maker cancels out, then plug in $t = 1$.",
       "statement": "<p>Evaluate $\\lim_{t \\to 1} \\frac{3t - 3}{2 - \\sqrt{5 - t}}$.</p>",
       "oldExam": true
-    },
-    {
-      "id": "2.1.1-q46",
-      "number": 46,
-      "stage": 3,
-      "half": "harder",
-      "asking": "Compare the limits of $f(x)$ and $g(x)$ individually with the limit of their sum $f(x) + g(x)$, and answer whether the sum law holds when the individual limits fail to exist.",
-      "statement": "<p>Let $f(x) = \\frac{1}{x}$ and $g(x) = \\frac{-1}{x}$.</p><ol type=\"a\"><li>Evaluate $\\lim_{x \\to 0} f(x)$ and $\\lim_{x \\to 0} g(x)$.</li><li>Evaluate $\\lim_{x \\to 0} [f(x) + g(x)]$.</li><li>Is it always true that $\\lim_{x \\to a} [f(x) + g(x)] = \\lim_{x \\to a} f(x) + \\lim_{x \\to a} g(x)$?</li></ol>",
-      "oldExam": false
     },
     {
       "id": "2.1.1-q48",

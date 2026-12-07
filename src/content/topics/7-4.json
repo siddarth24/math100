@@ -39,6 +39,7 @@
     }
   ],
   "staged": true,
+  "practiceNote": "Symmetry is a curve-sketching shortcut rather than a standalone exam topic — do these four to lock in the even, odd, and period checks, then move on to 7.6.",
   "questions": [
     {
       "id": "7.4-q1",
@@ -71,36 +72,6 @@
       "oldExam": false
     },
     {
-      "id": "7.4-q3",
-      "number": 3,
-      "stage": 1,
-      "half": "first",
-      "asking": "Draw the left half ($x < 0$) of the curve so that the completed graph is symmetric across the $y$-axis.",
-      "statement": "<p>Suppose $f(x)$ is an even function defined for all real numbers. Below is the curve $y = f(x)$ when $x > 0$. Complete the sketch of the curve.</p>",
-      "figures": [
-        {
-          "src": "/figures/7.4-q3.png",
-          "alt": "Coordinate axes showing a curve drawn only for x > 0: starting at the origin (0, 0), dipping below the x-axis to a local minimum, and then rising above the x-axis to the right."
-        }
-      ],
-      "oldExam": false
-    },
-    {
-      "id": "7.4-q4",
-      "number": 4,
-      "stage": 1,
-      "half": "first",
-      "asking": "Draw the left half ($x < 0$) of the curve so that the completed graph has $180^\\circ$ rotational symmetry about the origin.",
-      "statement": "<p>Suppose $f(x)$ is an odd function defined for all real numbers. Below is the curve $y = f(x)$ when $x > 0$. Complete the sketch of the curve.</p>",
-      "figures": [
-        {
-          "src": "/figures/7.4-q4.png",
-          "alt": "Coordinate axes showing the same x > 0 curve starting at (0, 0), dipping to a minimum in the fourth quadrant, and rising into the first quadrant."
-        }
-      ],
-      "oldExam": false
-    },
-    {
       "id": "7.4-q5",
       "number": 5,
       "stage": 2,
@@ -110,48 +81,12 @@
       "oldExam": false
     },
     {
-      "id": "7.4-q6",
-      "number": 6,
-      "stage": 2,
-      "half": "harder",
-      "asking": "Find a nonzero constant period $p$ and verify algebraically that $f(x + p) = f(x)$ for all $x$.",
-      "statement": "<p>$$f(x) = \\sin(x) + \\cos\\left(\\frac{x}{2}\\right)$$</p><p>Show that $f(x)$ is periodic.</p>",
-      "oldExam": false
-    },
-    {
-      "id": "7.4-q7",
-      "number": 7,
-      "stage": 2,
-      "half": "first",
-      "asking": "Replace $x$ with $-x$ to test for even or odd symmetry, and check whether the formula repeats periodically.",
-      "statement": "<p>$$f(x) = x^4 + 5x^2 + \\cos(x^3)$$</p><p>What symmetries (even, odd, periodic) does $f(x)$ have?</p>",
-      "oldExam": false
-    },
-    {
-      "id": "7.4-q8",
-      "number": 8,
-      "stage": 2,
-      "half": "first",
-      "asking": "Test $f(-x)$ against $f(x)$ and $-f(x)$ for even/odd symmetry, and check whether $f(x)$ is periodic.",
-      "statement": "<p>$$f(x) = x^5 + 5x^4$$</p><p>What symmetries (even, odd, periodic) does $f(x)$ have?</p>",
-      "oldExam": false
-    },
-    {
       "id": "7.4-q9",
       "number": 9,
       "stage": 2,
       "half": "first",
       "asking": "Since the basic $\\tan u$ function repeats every $\\pi$ units, set $\\pi p = \\pi$ to find the period $p$.",
       "statement": "<p>$$f(x) = \\tan(\\pi x)$$</p><p>What is the period of $f(x)$?</p>",
-      "oldExam": false
-    },
-    {
-      "id": "7.4-q10",
-      "number": 10,
-      "stage": 3,
-      "half": "harder",
-      "asking": "Find the period of $\\tan(3x)$ (which is $\\pi/3$) and the period of $\\sin(4x)$ (which is $2\\pi/4 = \\pi/2$), then find the smallest positive number that is a whole-number multiple of both.",
-      "statement": "<p>$$f(x) = \\tan(3x) + \\sin(4x)$$</p><p>What is the period of $f(x)$?</p>",
       "oldExam": false
     }
   ]

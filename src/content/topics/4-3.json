@@ -76,24 +76,6 @@
       "oldExam": false
     },
     {
-      "id": "4.3-q5",
-      "number": 5,
-      "stage": 2,
-      "half": "first",
-      "asking": "Use the chain rule: differentiate the outer power $(\\dots)^{17}$ first, then multiply by the derivative of the polynomial inside the brackets.",
-      "statement": "<p>Evaluate the derivative of $T(k) = (4k^4 + 2k^2 + 1)^{17}$.</p>",
-      "oldExam": false
-    },
-    {
-      "id": "4.3-q7",
-      "number": 7,
-      "stage": 2,
-      "half": "first",
-      "asking": "Peel three layers from outside in: first the outer $e^{(\\dots)}$, then $\\cos(\\dots)$, and finally the innermost $x^2$.",
-      "statement": "<p>Evaluate the derivative of $f(x) = e^{\\cos(x^2)}$.</p>",
-      "oldExam": false
-    },
-    {
       "id": "4.3-q10",
       "number": 10,
       "stage": 2,
@@ -101,24 +83,6 @@
       "asking": "Keep the exponential $e^{x^2 + \\cos x}$ intact and multiply by the derivative of the exponent $(x^2 + \\cos x)$.",
       "statement": "<p>Evaluate $f'(x)$ if $f(x) = e^{x^2 + \\cos x}$.</p>",
       "oldExam": true
-    },
-    {
-      "id": "4.3-q14",
-      "number": 14,
-      "stage": 2,
-      "half": "first",
-      "asking": "Differentiate the outer $\\sec(u) \\to \\sec(u)\\tan(u)$ with $u = e^{2x+7}$ inside, then multiply by the derivative of $e^{2x+7}$.",
-      "statement": "<p>Evaluate the derivative of $f(x) = \\sec(e^{2x + 7})$.</p>",
-      "oldExam": false
-    },
-    {
-      "id": "4.3-q15",
-      "number": 15,
-      "stage": 2,
-      "half": "first",
-      "asking": "Simplify with $\\tan^2 x + 1 = \\sec^2 x$ first (or differentiate directly), then find $y(\\pi/4)$ and $y'(\\pi/4)$ and plug into $y = y_0 + m(x - \\pi/4)$.",
-      "statement": "<p>Find the tangent line to the curve $y = (\\tan^2 x + 1)\\cos^2 x$ at the point $x = \\dfrac{\\pi}{4}$.</p>",
-      "oldExam": false
     },
     {
       "id": "4.3-q16",
@@ -182,15 +146,6 @@
       "asking": "Differentiate using the product and chain rules in terms of $x$, then plug in $x = 2$ along with the given values of $h(4)$ and $h'(4)$.",
       "statement": "<p>Find $g'(2)$ if $g(x) = x^3 h(x^2)$, where $h(4) = 2$ and $h'(4) = -2$.</p>",
       "oldExam": true
-    },
-    {
-      "id": "4.3-q31",
-      "number": 31,
-      "stage": 3,
-      "half": "harder",
-      "asking": "Find the time $t \\in [-\\pi/2, \\pi/2]$ at which the curve traced by $(x(t), y(t)) = (\\cos t, \\sin t)$ has tangent slope $\\mathrm{d}y/\\mathrm{d}x = -1$.",
-      "statement": "<p>A particle moves along the Cartesian plane from time $t = -\\pi/2$ to time $t = \\pi/2$. The $x$-coordinate of the particle at time $t$ is given by $x = \\cos t$, and the $y$-coordinate is given by $y = \\sin t$, so the particle traces a curve in the plane. When does the tangent line to that curve have slope $-1$?</p>",
-      "oldExam": false
     },
     {
       "id": "4.3-q35",

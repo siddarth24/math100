@@ -50,6 +50,24 @@
       "asking": "Read the degree-$3$ Maclaurin polynomial $T_3(x)$ off the given 4th-degree polynomial $T_4(x)$.",
       "statement": "<p>The 4th-degree Maclaurin polynomial for $f(x)$ is</p>$$T_4(x) = x^4 - x^3 + x^2 - x + 1$$<p>What is the third-degree Maclaurin polynomial for $f(x)$?</p>",
       "oldExam": false
+    },
+    {
+      "id": "9.4-q4",
+      "number": 4,
+      "stage": 2,
+      "half": "first",
+      "asking": "Compute $f(0)$, $f'(0)$, and $f''(0)$ (or multiply the degree-$2$ Maclaurin polynomials for $e^{3x}$ and $\\cos x$), then plug in $x = 0.1$.",
+      "statement": "<ol type=\"a\"><li>Find the second-order Taylor polynomial for $f(x) = e^{3x}\\cos(x)$ about $x = 0$.</li><li>Use your answer from part (a) to approximate $e^{0.3}\\cos(0.1)$ by a rational number. You may leave your answer in calculator-ready form.</li></ol>",
+      "oldExam": true
+    },
+    {
+      "id": "9.4-q5",
+      "number": 5,
+      "stage": 2,
+      "half": "harder",
+      "asking": "Multiply the Maclaurin polynomials for $\\sin x$ and $\\cos(5x)$ and drop every term of degree higher than $3$, then substitute $x = 0.1$.",
+      "statement": "<ol type=\"a\"><li>Find the third-order Taylor polynomial for $f(x) = \\sin(x)\\cos(5x)$ about $x = 0$.</li><li>Use your answer from part (a) to approximate $\\sin(0.1)\\cos(0.5)$. You may leave your answer in calculator-ready form.</li></ol>",
+      "oldExam": true
     }
   ]
 }

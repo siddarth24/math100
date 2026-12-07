@@ -5,10 +5,10 @@
   "shortTitle": "Asymptotes",
   "group": "limits",
   "order": 4,
-  "flavour": "B",
-  "goal": "Use limits at $0$ and $\\infty$ to read biological reaction curves (like Michaelis–Menten and Hill equations) and find their maximum speed and half-saturation point.",
+  "flavour": "all",
+  "goal": "Find vertical and horizontal asymptotes using infinite limits and limits at $\\pm\\infty$—including tricky $|x|$, $\\sqrt{x^2 + c}$, and $e^x$ expressions—and read biological saturation curves.",
   "beforeThis": {
-    "skill": "Quick check: to see how a reaction behaves at tiny concentrations, plug in $x \\approx 0$; to find its top speed (horizontal asymptote), let $x \\to \\infty$.",
+    "skill": "Quick check: vertical asymptotes happen where the denominator hits $0$ and the numerator stays nonzero; horizontal asymptotes come from taking BOTH $\\lim_{x \\to +\\infty}$ and $\\lim_{x \\to -\\infty}$ (remember $\\sqrt{x^2} = |x|$, which flips sign for $x < 0$!).",
     "links": [
       {
         "label": "Precalculus: Power functions and rational expressions",
@@ -44,6 +44,7 @@
     }
   ],
   "staged": false,
+  "practiceNote": "Questions 3–5 are classic UBC midterm and final asymptote problems for all flavours; Questions 1–2 are biological reaction-curve applications (Flavour B).",
   "questions": [
     {
       "id": "2.2-q1",
@@ -62,6 +63,33 @@
       "statement": "<p>Hill functions are sometimes used to represent a biochemical “switch,” that is a rapid transition from one state to another. Consider the functions:</p>$$y_1(x) = \\frac{x^2}{1 + x^2}, \\qquad y_2(x) = \\frac{x^5}{1 + x^5}$$<p>where $x \\ge 0$.</p><ol type=\"a\"><li>Where do these functions intersect?</li><li>What are the asymptotes of these functions?</li><li>Which of these functions increases fastest near the origin?</li><li>Which is the sharpest “switch” and why?</li></ol>",
       "stage": null,
       "oldExam": false
+    },
+    {
+      "id": "2.2-q3",
+      "number": 3,
+      "half": "first",
+      "asking": "Check whether the denominator can ever be zero, then take both $\\lim_{x \\to +\\infty}$ and $\\lim_{x \\to -\\infty}$ using $\\sqrt{x^2} = |x|$.",
+      "statement": "<p>Find all vertical and horizontal asymptotes of the curve $f(x) = \\dfrac{x - 4}{\\sqrt{4x^2 + 3}}$.</p>",
+      "stage": null,
+      "oldExam": true
+    },
+    {
+      "id": "2.2-q4",
+      "number": 4,
+      "half": "first",
+      "asking": "Factor $x^2 - 4x$ to locate vertical asymptotes (checking that the numerator is nonzero there), then evaluate the limits as $x \\to +\\infty$ and $x \\to -\\infty$.",
+      "statement": "<p>Find all vertical and horizontal asymptotes of $f(x) = \\dfrac{x^2 - 1}{|x^2 - 4x|}$.</p>",
+      "stage": null,
+      "oldExam": true
+    },
+    {
+      "id": "2.2-q5",
+      "number": 5,
+      "half": "harder",
+      "asking": "Check where $e^x - 1 = 0$ (and verify the numerator is nonzero), then remember $e^x \\to \\infty$ as $x \\to +\\infty$ while $e^x \\to 0$ as $x \\to -\\infty$.",
+      "statement": "<p>Consider the function $g(x) = \\dfrac{e^x + 1}{e^x - 1}$.</p><ol type=\"a\"><li>Find all vertical asymptotes of $g(x)$.</li><li>Find all horizontal asymptotes of $g(x)$ by evaluating both $\\lim_{x \\to +\\infty} g(x)$ and $\\lim_{x \\to -\\infty} g(x)$.</li></ol>",
+      "stage": null,
+      "oldExam": true
     }
   ]
 }

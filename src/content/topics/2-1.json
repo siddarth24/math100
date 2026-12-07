@@ -103,39 +103,12 @@
       "oldExam": false
     },
     {
-      "id": "2.1-q10",
-      "number": 10,
-      "stage": 2,
-      "half": "first",
-      "asking": "See what height $\\sin t$ approaches as the angle $t$ shrinks to $0$ radians on the unit circle.",
-      "statement": "<p>Evaluate $\\lim_{t \\to 0} \\sin t$.</p>",
-      "oldExam": false
-    },
-    {
       "id": "2.1-q11",
       "number": 11,
       "stage": 2,
       "half": "first",
       "asking": "See what happens to the natural logarithm $\\log x$ as $x$ approaches $0$ through positive numbers.",
       "statement": "<p>Evaluate $\\lim_{x \\to 0^+} \\log x$.</p>",
-      "oldExam": false
-    },
-    {
-      "id": "2.1-q12",
-      "number": 12,
-      "stage": 2,
-      "half": "first",
-      "asking": "See what number $y^2$ gets close to as $y$ gets right next to $3$ (since $y^2$ has no holes or jumps, you can just plug in $y = 3$).",
-      "statement": "<p>Evaluate $\\lim_{y \\to 3} y^2$.</p>",
-      "oldExam": false
-    },
-    {
-      "id": "2.1-q13",
-      "number": 13,
-      "stage": 2,
-      "half": "first",
-      "asking": "See what happens to $1/x$ when you divide $1$ by a tiny negative number (like $-0.0001$) as $x \\to 0^-$.",
-      "statement": "<p>Evaluate $\\lim_{x \\to 0^-} \\frac{1}{x}$.</p>",
       "oldExam": false
     },
     {
@@ -154,15 +127,6 @@
       "half": "first",
       "asking": "See what happens to $1/x^2$ when you divide $1$ by a tiny positive number $x^2$ as $x \\to 0$ from either side.",
       "statement": "<p>Evaluate $\\lim_{x \\to 0} \\frac{1}{x^2}$.</p>",
-      "oldExam": false
-    },
-    {
-      "id": "2.1-q16",
-      "number": 16,
-      "stage": 2,
-      "half": "first",
-      "asking": "Find the height of the flat horizontal line $y = 1/10$ as $x$ approaches $3$ (a constant never changes height!).",
-      "statement": "<p>Evaluate $\\lim_{x \\to 3} \\frac{1}{10}$.</p>",
       "oldExam": false
     },
     {

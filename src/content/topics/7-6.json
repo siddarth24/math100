@@ -22,12 +22,6 @@
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=FAj9w06OhH0",
       "watchFor": "Shows how domain, asymptotes, $f'(x)$, and $f''(x)$ fit together to determine the full shape of a curve."
-    },
-    {
-      "title": "Hyperbolic Functions: Definitions, Identities, Derivatives, and Inverses",
-      "creator": "Professor Dave Explains",
-      "url": "https://www.youtube.com/watch?v=uMXcKY_w3w4",
-      "watchFor": "Sketches $\\sinh$ and $\\cosh$, shows $(\\sinh x)' = \\cosh x$, and restricts $\\cosh$ to $x \\ge 0$ so $\\operatorname{arcosh}$ is a function. Then $(\\operatorname{arcosh} x)' = 1/\\sqrt{x^2 - 1}$."
     }
   ],
   "slowWalkthrough": [
@@ -67,15 +61,6 @@
       "oldExam": true
     },
     {
-      "id": "7.6-q4",
-      "number": 4,
-      "stage": 2,
-      "half": "first",
-      "asking": "Use the provided formulas for $f(x)$, $f'(x)$, and $f''(x)$ to find all extrema, concavity intervals, and asymptotes, and sketch $f(x)$.",
-      "statement": "<p>The first and second derivatives of the function $f(x) = \\dfrac{x^3}{1 - x^2}$ are:</p>$$f'(x) = \\frac{3x^2 - x^4}{(1 - x^2)^2} \\qquad \\text{and} \\qquad f''(x) = \\frac{6x + 2x^3}{(1 - x^2)^3}$$<p>Graph $f(x)$. Include local and absolute maxima and minima, regions where the curve is concave upward or downward, and any asymptotes.</p>",
-      "oldExam": true
-    },
-    {
       "id": "7.6-q6",
       "number": 6,
       "stage": 2,
@@ -92,15 +77,6 @@
       "asking": "Find all intervals of increase/decrease, concavity, inflection points, and local/global extrema of $f(x) = x e^{-x^2/2}$, and sketch its graph.",
       "statement": "<p>Consider the function $f(x) = x e^{-x^2/2}$.</p><p><em>Note:</em> $\\lim_{x \\to \\pm\\infty} f(x) = 0$.</p><ol type=\"a\"><li>Find all inflection points and intervals of increase, decrease, convexity up, and convexity down. You may use without proof the formula $f''(x) = (x^3 - 3x)e^{-x^2/2}$.</li><li>Find local and global minima and maxima.</li><li>Use all the above to draw a graph for $f$. Indicate all special points on the graph.</li></ol>",
       "oldExam": true
-    },
-    {
-      "id": "7.6-q8",
-      "number": 8,
-      "stage": 2,
-      "half": "first",
-      "asking": "Find the intervals of increase/decrease, local extrema, concavity, and inflection points of $f(x) = x + 2\\sin x$, and sketch its graph.",
-      "statement": "<p>Use the techniques from this section to sketch the graph of $f(x) = x + 2\\sin x$.</p>",
-      "oldExam": false
     },
     {
       "id": "7.6-q9",
@@ -136,15 +112,6 @@
       "half": "harder",
       "asking": "Sketch $y = x^5 - x$ with all extrema and inflection points, and use the local maximum and minimum heights to determine how many real roots $x^5 - x + k = 0$ has for each value of $k$.",
       "statement": "<p>(a) Sketch the graph of $y = f(x) = x^5 - x$, indicating asymptotes, local maxima and minima, inflection points, and where the graph is concave up/concave down.</p><p>(b) Consider the function $f(x) = x^5 - x + k$, where $k$ is a constant, $-\\infty < k < \\infty$. How many roots does the function have? (Your answer might depend on the value of $k$.)</p>",
-      "oldExam": true
-    },
-    {
-      "id": "7.6-q14",
-      "number": 14,
-      "stage": 3,
-      "half": "harder",
-      "asking": "Sketch $\\sinh(x)$ and $\\cosh(x)$, specify the domains and graphs of their inverses $\\sinh^{-1}(x)$ and $\\cosh^{-1}(x)$, and find a formula for $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\{\\cosh^{-1}(x)\\}$.",
-      "statement": "<p>The hyperbolic trigonometric functions $\\sinh(x)$ and $\\cosh(x)$ are defined by</p>$$\\sinh(x) = \\frac{e^x - e^{-x}}{2} \\qquad \\cosh(x) = \\frac{e^x + e^{-x}}{2}$$<p>They have many properties that are similar to corresponding properties of $\\sin(x)$ and $\\cos(x)$. In particular, it is easy to see that</p>$$\\frac{\\mathrm{d}}{\\mathrm{d}x} \\sinh(x) = \\cosh(x) \\qquad \\frac{\\mathrm{d}}{\\mathrm{d}x} \\cosh(x) = \\sinh(x) \\qquad \\cosh^2(x) - \\sinh^2(x) = 1$$<p>You may use these properties in your solution to this question.</p><ol type=\"a\"><li>Sketch the graphs of $\\sinh(x)$ and $\\cosh(x)$.</li><li>Define inverse hyperbolic trigonometric functions $\\sinh^{-1}(x)$ and $\\cosh^{-1}(x)$, carefully specifying their domains of definition. Sketch the graphs of $\\sinh^{-1}(x)$ and $\\cosh^{-1}(x)$.</li><li>Find $\\dfrac{\\mathrm{d}}{\\mathrm{d}x}\\left\\{\\cosh^{-1}(x)\\right\\}$.</li></ol>",
       "oldExam": true
     }
   ]

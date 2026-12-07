@@ -106,15 +106,6 @@
       "oldExam": false
     },
     {
-      "id": "3.3-q8",
-      "number": 8,
-      "stage": 1,
-      "half": "first",
-      "asking": "State the physical units of the derivative $s'(t)$ when $s$ is in metres and $t$ is in seconds.",
-      "statement": "<p>Suppose $s(t)$ is a function, with $t$ measured in seconds, and $s$ measured in metres. What are the units of $s'(t)$?</p>",
-      "oldExam": false
-    },
-    {
       "id": "3.3-q9",
       "number": 9,
       "stage": 2,
@@ -142,15 +133,6 @@
       "oldExam": true
     },
     {
-      "id": "3.3-q14",
-      "number": 14,
-      "stage": 2,
-      "half": "first",
-      "asking": "Find the exact slope of the tangent line at $x = 0$ by setting up and evaluating the limit definition of the derivative at $x = 0$.",
-      "statement": "<p>Use the definition of the derivative to find the slope of the tangent line to the curve $f(x) = x \\log_{10}(2x + 10)$ at the point $x = 0$.</p>",
-      "oldExam": false
-    },
-    {
       "id": "3.3-q16",
       "number": 16,
       "stage": 2,
@@ -175,24 +157,6 @@
       "half": "harder",
       "asking": "Test whether $f'(0)$ exists by computing the left-hand and right-hand difference-quotient limits at $x = 0$ and checking if they are equal.",
       "statement": "<p>Determine whether the derivative of the following function exists at $x = 0$.</p>$$f(x) = \\begin{cases} x \\cos x & \\text{if } x \\ge 0 \\\\ \\sqrt{x^2 + x^4} & \\text{if } x < 0 \\end{cases}$$<p>You must justify your answer using the definition of a derivative.</p>",
-      "oldExam": true
-    },
-    {
-      "id": "3.3-q20",
-      "number": 20,
-      "stage": 3,
-      "half": "harder",
-      "asking": "Test whether $f'(0)$ exists by evaluating the left-hand and right-hand difference-quotient limits at $x = 0$.",
-      "statement": "<p>Determine whether the derivative of the following function exists at $x = 0$:</p>$$f(x) = \\begin{cases} x \\cos x & \\text{if } x \\le 0 \\\\ \\sqrt{1 + x} - 1 & \\text{if } x > 0 \\end{cases}$$<p>You must justify your answer using the definition of a derivative.</p>",
-      "oldExam": true
-    },
-    {
-      "id": "3.3-q21",
-      "number": 21,
-      "stage": 3,
-      "half": "harder",
-      "asking": "Test whether $f'(0)$ exists by evaluating the left-hand and right-hand difference-quotient limits at $x = 0$.",
-      "statement": "<p>Determine whether the derivative of the following function exists at $x = 0$:</p>$$f(x) = \\begin{cases} x^3 - 7x^2 & \\text{if } x \\le 0 \\\\[4pt] x^3 \\cos\\left(\\dfrac{1}{x}\\right) & \\text{if } x > 0 \\end{cases}$$<p>You must justify your answer using the definition of a derivative.</p>",
       "oldExam": true
     },
     {

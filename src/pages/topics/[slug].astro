@@ -58,7 +58,7 @@ const tocItems: TocItem[] = [
     <div class="study-path-header">
       <h2 id="study-path-heading" class="study-path-heading">Watch &amp; prepare</h2>
       <p class="study-path-intro">
-        Watch one short video to get the idea, then jump straight into Stage 1 practice. Only open the full lecture if you’re still stuck.
+        Watch {d.seeIt.length === 1 ? 'this short video' : 'these short videos'} to get the idea, then jump straight into {d.staged ? 'Stage 1 practice' : 'the practice problems'}. Only open the full lecture if you’re still stuck.
       </p>
     </div>
 
@@ -86,7 +86,9 @@ const tocItems: TocItem[] = [
     <div class="study-track">
       <div class="study-track-head">
         <h3 class="study-track-title">Start here: Quick intuition</h3>
-        <span class="study-track-meta">5–15 min · pick one, then try Stage 1</span>
+        <span class="study-track-meta">
+          {d.seeIt.length === 1 ? '5–15 min' : '5–15 min each · watch in order'} · {d.staged ? 'then try Stage 1' : 'then try the practice'}
+        </span>
       </div>
       <div class="video-grid" data-count={d.seeIt.length}>
         {

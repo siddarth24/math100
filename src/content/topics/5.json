@@ -62,15 +62,6 @@
       "oldExam": false
     },
     {
-      "id": "5-simple-square",
-      "number": 28,
-      "stage": 1,
-      "half": "first",
-      "asking": "Each side of a square is growing at a steady rate. Find how fast the area is growing when a side is $8\\text{ cm}$.",
-      "statement": "<p>Each side of a square is growing at $3\\text{ cm/s}$. How fast is the area of the square growing when a side is $8\\text{ cm}$?</p>",
-      "oldExam": false
-    },
-    {
       "id": "5-q6",
       "number": 6,
       "stage": 2,
@@ -117,21 +108,6 @@
         {
           "src": "/figures/5-q10.png",
           "alt": "Diagram of a 3D watering trough of length 2 m and vertical height 50 cm, whose cross-section is an isosceles trapezoid with bottom width 60 cm and top width 1 m."
-        }
-      ],
-      "oldExam": false
-    },
-    {
-      "id": "5-q11",
-      "number": 11,
-      "stage": 2,
-      "half": "harder",
-      "asking": "Find the rate at which the water depth in the tank is rising when the water is $10\\text{ cm}$ deep.",
-      "statement": "<p>A tank is $5$ metres long, and has a trapezoidal cross section with the dimensions shown below.</p><p>A hose is filling the tank up at a rate of one litre per second. How fast is the height of the water increasing when the water is $10$ centimetres deep?</p>",
-      "figures": [
-        {
-          "src": "/figures/5-q11.png",
-          "alt": "Diagram of a 5 m long prism tank of vertical height 1.25 m. The trapezoidal front face has a bottom horizontal base divided into two 3 m segments (total bottom width 6 m), a slanted left wall leaning outward by 1 m at the top over the 1.25 m vertical rise, and a slanted right wall rising inward over a 3 m horizontal run."
         }
       ],
       "oldExam": false
@@ -185,30 +161,6 @@
       "oldExam": true
     },
     {
-      "id": "5-q16",
-      "number": 16,
-      "stage": 2,
-      "half": "harder",
-      "asking": "Find the rate of change of the volume of the shell between the two concentric spheres at the time $t$ when $R(t) = 2r(t)$.",
-      "statement": "<p>Two spheres are centred at the same point. The radius $R$ of the bigger sphere at time $t$ is given by $R(t) = 10 + 2t$, while the radius $r$ of the smaller sphere is given by $r(t) = 6t$, $t \\ge 0$. How fast is the volume between the spheres (inside the big sphere and outside the small sphere) changing when the bigger sphere has a radius twice as large as the smaller?</p>",
-      "oldExam": false
-    },
-    {
-      "id": "5-q17",
-      "number": 17,
-      "stage": 2,
-      "half": "harder",
-      "asking": "Find the rate at which the area of the triangle formed by the two sticks and the ground is changing when the peak height is $120\\text{ cm}$.",
-      "statement": "<p>You attach two sticks together at their ends, and stick the other ends in the mud. One stick is $150\\text{ cm}$ long, and the other is $200\\text{ cm}$.</p><p>The structure starts out being $1.4$ metres high at its peak, but the sticks slide, and the height decreases at a constant rate of three centimetres per minute. How quickly is the area of the triangle (formed by the two sticks and the level ground) changing when the height of the structure is $120\\text{ cm}$?</p>",
-      "figures": [
-        {
-          "src": "/figures/5-q17.png",
-          "alt": "Triangle formed by a left stick of length 150 cm, a right stick of length 200 cm, and the horizontal ground, with peak height labeled 1.4 m."
-        }
-      ],
-      "oldExam": false
-    },
-    {
       "id": "5-q20",
       "number": 20,
       "stage": 2,
@@ -219,21 +171,6 @@
         {
           "src": "/figures/5-q20.png",
           "alt": "Inverted cone representing a martini glass with top diameter labeled 10 and both slant sides labeled 10."
-        }
-      ],
-      "oldExam": false
-    },
-    {
-      "id": "5-q22",
-      "number": 22,
-      "stage": 3,
-      "half": "harder",
-      "asking": "Use the equations of the quadrilateral's bottom and top edges to find the speed of the moving point at $(0, -2)$, and at $(0, 2)$ find both $\\mathrm{d}y/\\mathrm{d}t$ and the speed of the point.",
-      "statement": "<p>A point is moving in the $xy$-plane along the quadrilateral shown below.</p><ol type=\"a\"><li>When the point is at $(0, -2)$, it is moving to the right. An observer stationed at the origin must turn at a rate of one radian per second to keep looking directly at the point. How fast is the point moving?</li><li>When the point is at $(0, 2)$, its $x$-coordinate is increasing at a rate of one unit per second. How fast is its $y$-coordinate changing? How fast is the point moving?</li></ol>",
-      "figures": [
-        {
-          "src": "/figures/5-q22.png",
-          "alt": "Coordinate grid with unit ticks at x = 1 and y = 1 showing a quadrilateral with vertices at (-4, -2), (3, -2), (2, 1), and (-2, 3). The bottom edge lies on y = -2 and the top edge passes through (-2, 3), (0, 2), and (2, 1)."
         }
       ],
       "oldExam": false

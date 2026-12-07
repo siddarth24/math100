@@ -43,15 +43,6 @@
       "oldExam": true
     },
     {
-      "id": "8.3-q2",
-      "number": 2,
-      "stage": 2,
-      "half": "harder",
-      "asking": "Set $f'(x) = 0$ to find the critical point inside $[0, 2]$, then compare $f(x)$ at the critical point against the two endpoints $x = 0$ and $x = 2$.",
-      "statement": "<p>Find the global maximum and the global minimum for $f(x) = x^5 - 5x - 10$ on the interval $[0, 2]$.</p>",
-      "oldExam": true
-    },
-    {
       "id": "8.3-q3",
       "number": 3,
       "stage": 2,
@@ -67,15 +58,6 @@
       "half": "harder",
       "asking": "Find the $(x, y)$ coordinates of the local maximum and local minimum of $h(x) = x^3 - 12x + 4$.",
       "statement": "<p>Consider the function $h(x) = x^3 - 12x + 4$. What are the coordinates of the local maximum of $h(x)$? What are the coordinates of the local minimum of $h(x)$?</p>",
-      "oldExam": true
-    },
-    {
-      "id": "8.3-q5",
-      "number": 5,
-      "stage": 2,
-      "half": "harder",
-      "asking": "Find the $(x, y)$ coordinates of the local maximum and local minimum of $h(x) = 2x^3 - 24x + 1$.",
-      "statement": "<p>Consider the function $h(x) = 2x^3 - 24x + 1$. What are the coordinates of the local maximum of $h(x)$? What are the coordinates of the local minimum of $h(x)$?</p>",
       "oldExam": true
     },
     {
@@ -133,15 +115,6 @@
           "alt": "A semicircle with its flat diameter along the bottom and an inscribed rectangle whose bottom edge lies centered on the diameter and whose top two corners touch the semicircular arc."
         }
       ],
-      "oldExam": true
-    },
-    {
-      "id": "8.3-q11",
-      "number": 11,
-      "stage": 2,
-      "half": "harder",
-      "asking": "Express the maximum possible volume of a closed circular cylinder in terms of its fixed total surface area $A$.",
-      "statement": "<p>Find the maximal possible volume of a cylinder with surface area $A$.</p>",
       "oldExam": true
     },
     {

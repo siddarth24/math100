@@ -59,6 +59,24 @@
       "asking": "Write the 5th-degree Maclaurin polynomial for $6\\arctan x$ and evaluate it at a known special-angle input to estimate $\\pi$.",
       "statement": "<p>Use a 5th-order Maclaurin polynomial for $6\\arctan x$ to approximate $\\pi$.</p>",
       "oldExam": false
+    },
+    {
+      "id": "9.5-q11",
+      "number": 11,
+      "stage": 2,
+      "half": "first",
+      "asking": "Multiply the known Maclaurin polynomials $e^x \\approx 1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!}$ and $\\frac{1}{1-x} \\approx 1 + x + x^2 + x^3$ and collect only the $x^3$ terms.",
+      "statement": "<p>Find the coefficient of the $x^3$ term of the Maclaurin polynomial (about $x = 0$) of $f(x) = \\dfrac{e^x}{1 - x}$.</p>",
+      "oldExam": true
+    },
+    {
+      "id": "9.5-q12",
+      "number": 12,
+      "stage": 3,
+      "half": "harder",
+      "asking": "Plug $x = 0$ and $y(0) = 0$ into the differential equation to get $y'(0)$, then differentiate $y' = y + e^{-y}$ implicitly using the chain rule to find $y''(0)$.",
+      "statement": "<p>Let $y(x)$ be the solution to the differential equation $y' = y + e^{-y}$ satisfying $y(0) = 0$. Find the second-order Maclaurin polynomial $T_2(x)$ of $y(x)$.</p>",
+      "oldExam": true
     }
   ]
 }
