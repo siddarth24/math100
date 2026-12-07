@@ -84,7 +84,7 @@ const startLabel = formatStart(startSeconds);
   <div class="yt-meta">
     <span class="video-creator">{creator}</span>
     <div class="yt-title-line">
-      <a href={url} class="video-link">{title}</a>
+      <a href={url} class="video-link" target="_blank" rel="noopener noreferrer">{title}</a>
       {durationNote && <span class="video-duration-note"> ({durationNote})</span>}
     </div>
     {
