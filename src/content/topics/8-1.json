@@ -6,7 +6,7 @@
   "group": "optimization",
   "order": 23,
   "flavour": "all",
-  "goal": "Spot every place a peak or valley could hide: flat spots where $f'(c) = 0$ (critical points) and sharp corners where $f'(c)$ does not exist (singular points).",
+  "goal": "Spot every place a peak or valley could hide: flat spots where $f'(c) = 0$ (critical points), sharp corners or discontinuities where $f'(c)$ does not exist (singular points), and domain endpoints.",
   "beforeThis": {
     "skill": "Quick check: a local max/min is the highest/lowest point in its immediate neighbourhood; a global max/min is the champion across the entire domain.",
     "links": [
@@ -28,13 +28,6 @@
       "creator": "CodeLucky",
       "url": "https://www.youtube.com/watch?v=QFTctTBCwFw",
       "watchFor": "Counts sharp corners and cusps, where $f'$ does not exist, as singular points that can still be local maxima or minima."
-    }
-  ],
-  "slowWalkthrough": [
-    {
-      "title": "Calculus 1 Lecture 3.7: Optimization; Max/Min Application Problems",
-      "creator": "Professor Leonard",
-      "url": "https://www.youtube.com/watch?v=SWZcq_biZLw"
     }
   ],
   "staged": true,

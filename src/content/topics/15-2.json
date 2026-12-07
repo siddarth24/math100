@@ -37,7 +37,7 @@
       "number": 5,
       "stage": 1,
       "half": "first",
-      "asking": "Differentiate step by step with respect to the indicated variable while holding the other variable fixed as a constant.",
+      "asking": "Differentiate step by step with respect to each indicated variable while holding the other variables fixed as constants, then plug in $(3, 2, 1)$ in part (c).",
       "statement": "<p>Find the specified partial derivatives.</p><ol type=\"a\"><li>$f(x, y) = x^2 y^3$; $\\; f_{xx}(x, y), \\; f_{xyy}(x, y), \\; f_{yxy}(x, y)$</li><li>$f(x, y) = e^{xy^2}$; $\\; f_{xx}(x, y), \\; f_{xy}(x, y), \\; f_{xxy}(x, y), \\; f_{xyy}(x, y)$</li><li>$f(u, v, w) = \\dfrac{1}{u + 2v + 3w}$; $\\; \\dfrac{\\partial^3 f}{\\partial w \\partial v \\partial u}(u, v, w), \\; \\dfrac{\\partial^3 f}{\\partial w \\partial v \\partial u}(3, 2, 1)$</li></ol>",
       "oldExam": false
     },

@@ -4,11 +4,11 @@
   "title": "Inverse trigonometric functions and their derivatives",
   "shortTitle": "Inverse trig",
   "group": "computing-derivatives",
-  "order": 14,
+  "order": 16,
   "flavour": "all",
   "goal": "Differentiate inverse trig functions ($\\arcsin, \\arccos, \\arctan, \\operatorname{arcsec}$) and find the slope of an inverse function $f^{-1}$ by flipping the slope of $f$.",
   "beforeThis": {
-    "skill": "Intuition: an inverse function swaps $x$ and $y$, so its graph is flipped across $y = x$ and its slope is the reciprocal $\\frac{1}{f'(x)}$!",
+    "skill": "Intuition: an inverse function swaps $x$ and $y$, so its graph is flipped across $y = x$ and its slope at $b = f(a)$ is the reciprocal $\\frac{1}{f'(a)} = \\frac{1}{f'(f^{-1}(b))}$!",
     "links": [
       {
         "label": "Precalculus: Trigonometry and inverse trig domains",
@@ -34,13 +34,6 @@
       "creator": "Organic Chemistry Tutor",
       "url": "https://www.youtube.com/watch?v=Hw6ltuCEtuU",
       "watchFor": "Computes $(f^{-1})'(b) = 1/f'(a)$ after finding the input $a$ with $f(a) = b$."
-    }
-  ],
-  "slowWalkthrough": [
-    {
-      "title": "Calculus 1 Lecture 2.7: Implicit Differentiation",
-      "creator": "Professor Leonard",
-      "url": "https://www.youtube.com/watch?v=RUS4mKo9tBk"
     }
   ],
   "staged": true,
@@ -77,7 +70,7 @@
       "number": 9,
       "stage": 2,
       "half": "first",
-      "asking": "Use the chain rule $(\\arctan u)' = \\frac{u'}{1 + u^2}$ with $u = x/a$ and simplify the complex fraction.",
+      "asking": "Use the chain rule $(\\arctan u)' = \\frac{u'}{1 + u^2}$ with $u = x/a$, simplify the complex fraction, and state the domain of $f(x)$.",
       "statement": "<p>Differentiate $f(x) = \\dfrac{1}{a} \\arctan\\left(\\dfrac{x}{a}\\right)$, where $a$ is a nonzero constant. What is the domain of $f(x)$?</p>",
       "oldExam": false
     },
@@ -86,7 +79,7 @@
       "number": 10,
       "stage": 2,
       "half": "first",
-      "asking": "Use the product rule on $x \\arcsin x$ and the chain rule on $\\sqrt{1 - x^2}$—watch how neatly the two parts cancel!",
+      "asking": "Use the product rule on $x \\arcsin x$ and the chain rule on $\\sqrt{1 - x^2}$—watch how neatly the two parts cancel—and state the domain of $f(x)$.",
       "statement": "<p>Differentiate $f(x) = x \\arcsin x + \\sqrt{1 - x^2}$. What is the domain of $f(x)$?</p>",
       "oldExam": false
     },

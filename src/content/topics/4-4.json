@@ -4,11 +4,11 @@
   "title": "Natural logarithm and logarithmic differentiation",
   "shortTitle": "Logarithms",
   "group": "computing-derivatives",
-  "order": 15,
+  "order": 14,
   "flavour": "all",
   "goal": "Differentiate natural logarithms $(\\ln x)' = \\frac{1}{x}$, and use logs to tame giant products or formulas like $x^x$ where $x$ is in both the base and the exponent.",
   "beforeThis": {
-    "skill": "Quick check: taking $\\ln$ turns multiplication into addition ($\\ln(AB) = \\ln A + \\ln B$) and pulls exponents down in front ($\\ln(A^B) = B \\ln A$).",
+    "skill": "Quick check: taking $\\ln$ turns multiplication into addition ($\\ln(AB) = \\ln A + \\ln B$) and pulls exponents down in front ($\\ln(A^B) = B \\ln A$). Note: in UBC MATH 100 / CLP, $\\log x$ means the natural logarithm $\\ln x$.",
     "links": [
       {
         "label": "Precalculus: Exponentials and logarithms",
@@ -27,7 +27,7 @@
   "slowWalkthrough": [
     {
       "title": "Introduction to Logarithmic Differentiation",
-      "creator": "Khan Academy (Study Doc link)",
+      "creator": "Khan Academy",
       "url": "https://www.youtube.com/watch?v=9z1Dz60mWcQ"
     }
   ],
@@ -47,7 +47,7 @@
       "number": 5,
       "stage": 2,
       "half": "first",
-      "asking": "Pull the power down in front first ($\\ln(x^2) = 2\\ln x$) or use the chain rule $\\frac{1}{x^2} \\cdot 2x$.",
+      "asking": "Pull the power down in front first ($\\ln(x^2) = 2\\ln|x|$ for $x \\ne 0$) or use the chain rule $\\frac{1}{x^2} \\cdot 2x$.",
       "statement": "<p>Differentiate $f(x) = \\log(x^2)$.</p>",
       "oldExam": false
     },

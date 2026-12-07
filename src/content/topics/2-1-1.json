@@ -74,7 +74,7 @@
       "number": 14,
       "stage": 2,
       "half": "first",
-      "asking": "Plug in $x = 1$ first; since it gives $0/0$, factor or rationalize the expression to cancel the $(x - 1)$ term causing the zero, then plug in $x = 1$.",
+      "asking": "Plug in $x = 1$ directly—check whether the denominator is $0$ before doing any algebra.",
       "statement": "<p>Evaluate $\\lim_{x \\to 1} \\frac{\\log(1 + x) - x}{x^2}$.</p>",
       "oldExam": true
     },
@@ -110,7 +110,7 @@
       "number": 24,
       "stage": 2,
       "half": "first",
-      "asking": "The sine stays between $-1$ and $1$ no matter how fast it wiggles, and $x^2$ goes to $0$, so the product goes to $0$.",
+      "asking": "Use the squeeze theorem on $x^2 \\sin(1/x)$ by bounding $\\sin(1/x)$ between $-1$ and $1$ as $x \\to 0$.",
       "statement": "<p>Evaluate $\\lim_{x \\to 0} x^2 \\sin\\left(\\frac{1}{x}\\right)$.</p>",
       "oldExam": true
     },
@@ -155,7 +155,7 @@
       "number": 38,
       "stage": 2,
       "half": "first",
-      "asking": "Simplify the fraction to cancel the factor of $x$ making the denominator $0$, then plug in $x = 0$.",
+      "asking": "Plug in $x = 0$ directly—check whether $|x| + 2$ is $0$ at $x = 0$ before trying to cancel anything.",
       "statement": "<p>Evaluate $\\lim_{x \\to 0} \\frac{5x - 9}{|x| + 2}$.</p>",
       "oldExam": false
     },
@@ -182,7 +182,7 @@
       "number": 43,
       "stage": 3,
       "half": "harder",
-      "asking": "Combine or factor the expression so the $(t - 1)$ zero-maker cancels out, then plug in $t = 1$.",
+      "asking": "Rationalize the denominator using its conjugate so the $(t - 1)$ zero-maker cancels out, then plug in $t = 1$.",
       "statement": "<p>Evaluate $\\lim_{t \\to 1} \\frac{3t - 3}{2 - \\sqrt{5 - t}}$.</p>",
       "oldExam": true
     },

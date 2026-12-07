@@ -47,7 +47,7 @@
       "number": 3,
       "stage": 3,
       "half": "harder",
-      "asking": "Write down the third-degree Maclaurin polynomial $T_3(x)$ by dropping the degree-$4$ term from $T_4(x)$.",
+      "asking": "Read the degree-$3$ Maclaurin polynomial $T_3(x)$ off the given 4th-degree polynomial $T_4(x)$.",
       "statement": "<p>The 4th-degree Maclaurin polynomial for $f(x)$ is</p>$$T_4(x) = x^4 - x^3 + x^2 - x + 1$$<p>What is the third-degree Maclaurin polynomial for $f(x)$?</p>",
       "oldExam": false
     }

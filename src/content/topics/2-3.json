@@ -6,7 +6,7 @@
   "group": "limits",
   "order": 5,
   "flavour": "all",
-  "goal": "Check whether a graph can be drawn without lifting your pen (continuity), and glue piecewise formulas together smoothly by matching their heights at the seam.",
+  "goal": "Check whether a graph can be drawn without lifting your pen (continuity), and glue piecewise formulas together without a jump by matching their heights at the seam.",
   "beforeThis": {
     "skill": "Quick check: a formula only breaks where you divide by $0$, take an even root of a negative number, take $\\ln(\\le 0)$, or jump between two pieces.",
     "links": [
@@ -21,7 +21,7 @@
       "title": "Continuity & Types of Discontinuities",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=0S01H4S8djs",
-      "watchFor": "Pictures removable holes, jumps, and vertical asymptotes alongside the Intermediate Value Theorem (https://www.youtube.com/watch?v=n3G1L3yqPI0)."
+      "watchFor": "Pictures removable holes, jumps, and vertical asymptotes."
     }
   ],
   "slowWalkthrough": [
@@ -38,7 +38,7 @@
       "number": 1,
       "stage": 1,
       "half": "harder",
-      "asking": "Think of a periodic function with a denominator that hits $0$ over and over again (like $\\tan x$ or $1/\\sin x$).",
+      "asking": "Think of a periodic function with a denominator that hits $0$ over and over again, and write its formula or sketch it.",
       "statement": "<p>Give an example of a function (you can write a formula, or sketch a graph) that has infinitely many infinite discontinuities.</p>",
       "oldExam": false
     },
@@ -92,7 +92,7 @@
       "number": 10,
       "stage": 2,
       "half": "first",
-      "asking": "Since $1/\\sin x$ only breaks when you divide by $0$, exclude every angle $x$ where $\\sin x = 0$ (multiples of $\\pi$).",
+      "asking": "Find every real number $x$ where $1/\\sin x$ is continuous (check where the denominator is nonzero).",
       "statement": "<p>Describe all points for which this function is continuous: $f(x) = \\dfrac{1}{\\sin x}$.</p>",
       "oldExam": true
     },

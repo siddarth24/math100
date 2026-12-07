@@ -6,9 +6,9 @@
   "group": "slopes-and-derivative",
   "order": 10,
   "flavour": "all",
-  "goal": "Differentiate exponential functions: $e^x$ is the unique function whose slope equals its own height, and any other base $a^x$ just picks up an extra factor of $\\ln a$.",
+  "goal": "Differentiate exponential functions: $e^x$ is the unique exponential (with $f(0) = 1$) whose slope equals its own height, and any other base $a^x$ just picks up an extra factor of $\\ln a$.",
   "beforeThis": {
-    "skill": "Quick check: $(e^x)' = e^x$ and $(a^x)' = a^x \\ln a$. If $a > 1$ the curve grows ever steeper; if $0 < a < 1$ it decays toward $0$.",
+    "skill": "Quick check: $(e^x)' = e^x$ and $(a^x)' = a^x \\ln a$. If $a > 1$ the curve grows ever steeper; if $0 < a < 1$ it decays toward $0$. (Note: in UBC MATH 100 / CLP, $\\log x$ means the natural logarithm $\\ln x$.)",
     "links": [
       {
         "label": "Precalculus: Exponentials and logarithms",
@@ -68,7 +68,7 @@
       "number": 3,
       "stage": 1,
       "half": "first",
-      "asking": "Don't fall for the power-rule trap! The power rule $x^n \\to nx^{n-1}$ only works when the exponent is a constant number, not when $x$ is in the exponent.",
+      "asking": "Check whether the power rule formula $x e^{x - 1}$ gives the derivative of $e^x$, and decide if the statement is true or false.",
       "statement": "<p>True or false: $\\dfrac{\\mathrm{d}}{\\mathrm{d}x}\\{e^x\\} = x e^{x - 1}$.</p>",
       "oldExam": false
     },
@@ -86,7 +86,7 @@
       "number": 6,
       "stage": 3,
       "half": "harder",
-      "asking": "Take $\\ln$ (or simplify using exponent/log rules) to see which equations turn into a straight line $y = mx + b$.",
+      "asking": "Simplify each equation using $e^{\\log x} = x$ (remember $\\log = \\ln$) and exponent rules to see which ones turn into a straight line $y = mx + b$.",
       "statement": "<p>Which of the following functions describe a straight line?</p><ol type=\"a\"><li>$y = e^{3 \\log x} + 1$</li><li>$2y + 5 = e^{3 + \\log x}$</li><li>$y = e^{2x} + 4$</li><li>$y = e^{\\log x} 3^e + \\log 2$</li></ol>",
       "oldExam": false
     }

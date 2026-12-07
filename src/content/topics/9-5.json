@@ -6,7 +6,7 @@
   "group": "taylor-polynomials",
   "order": 31,
   "flavour": "all",
-  "goal": "Use the famous Maclaurin series (centered at $a = 0$) for $e^x$, $\\sin x$, $\\cos x$, $\\frac{1}{1-x}$, and $\\ln(1+x)$ as Lego blocks to build new Taylor polynomials without taking endless derivatives.",
+  "goal": "Use the famous Maclaurin polynomials (centered at $a = 0$) for $e^x$, $\\sin x$, $\\cos x$, $\\frac{1}{1-x}$, and $\\ln(1+x)$ as Lego blocks to build new Taylor polynomials without taking endless derivatives.",
   "beforeThis": {
     "skill": "Instead of differentiating $e^{-x^2}$ six times, just take the known pattern $e^u = 1 + u + \\frac{u^2}{2!} + \\frac{u^3}{3!} + \\cdots$ and plug in $u = -x^2$!",
     "links": [
@@ -38,7 +38,7 @@
       "number": 1,
       "stage": 2,
       "half": "first",
-      "asking": "Add the known Maclaurin series for $\\sin x$ (odd powers) and $\\cos x$ (even powers) up to the $x^{16}$ term—no differentiating needed!",
+      "asking": "Add the known Maclaurin polynomials for $\\sin x$ (odd powers) and $\\cos x$ (even powers) up to the $x^{16}$ term—no differentiating needed!",
       "statement": "<p>Give the 16th-order Maclaurin polynomial for $f(x) = \\sin x + \\cos x$.</p>",
       "oldExam": false
     },

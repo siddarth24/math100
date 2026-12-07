@@ -8,7 +8,7 @@
   "flavour": "all",
   "goal": "Break $\\frac{0}{0}$ and $\\frac{\\infty}{\\infty}$ limit ties using L'Hôpital's rule: compare the speed of the top ($f'$) to the speed of the bottom ($g'$).",
   "beforeThis": {
-    "skill": "Always test by plugging in first! L'Hôpital's rule only works on $\\frac{0}{0}$ or $\\frac{\\pm\\infty}{\\pm\\infty}$. For $0 \\cdot \\infty$, flip one piece into the bottom; for $1^\\infty$, take $\\ln$ first.",
+    "skill": "Always test by plugging in first! L'Hôpital's rule only works on $\\frac{0}{0}$ or $\\frac{\\pm\\infty}{\\pm\\infty}$. For $0 \\cdot \\infty$, flip one piece into the bottom; for $1^\\infty$, $0^0$, or $\\infty^0$, take $\\ln$ first.",
     "links": [
       {
         "label": "Precalculus: Exponentials and logarithms",
@@ -33,7 +33,7 @@
   "slowWalkthrough": [
     {
       "title": "L'Hôpital's Rule",
-      "creator": "Organic Chemistry Tutor (Study Doc link)",
+      "creator": "Organic Chemistry Tutor",
       "url": "https://www.youtube.com/watch?v=Gh48aOvWcxw"
     }
   ],
@@ -152,7 +152,7 @@
       "number": 18,
       "stage": 3,
       "half": "harder",
-      "asking": "Apply L'Hôpital's rule twice and look at how the answer changes depending on whether $k = 2$ (making the leading term cancel) or $k \\ne 2$.",
+      "asking": "Apply L'Hôpital's rule once (and cancel $x$), then check the limit separately for $k \\ne 2$ versus $k = 2$ (where $0/0$ remains and you apply L'Hôpital's rule again).",
       "statement": "<p>Evaluate $\\lim_{x \\to 0} \\dfrac{e^{k \\sin(x^2)} - (1 + 2x^2)}{x^4}$, where $k$ is a constant.</p>",
       "oldExam": true
     },
@@ -161,7 +161,7 @@
       "number": 21,
       "stage": 3,
       "half": "harder",
-      "asking": "Take $\\ln$ first (or rewrite as $e^{\\frac{\\ln(\\sin^2 x)}{x^2}}$) to turn the variable power into a fraction you can attack with L'Hôpital's rule.",
+      "asking": "Check the form first! As $x \\to 0$, $\\sin^2 x \\to 0^+$ and $1/x^2 \\to +\\infty$ (or in $e^{\\frac{\\ln(\\sin^2 x)}{x^2}}$, the exponent is $\\frac{-\\infty}{0^+}$). That is NOT indeterminate, so do NOT use L'Hôpital's rule—evaluate directly.",
       "statement": "<p>Evaluate $\\lim_{x \\to 0} \\sqrt[x^2]{\\sin^2 x}$.</p>",
       "oldExam": false
     },

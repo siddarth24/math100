@@ -46,7 +46,7 @@
       "id": "10-q2",
       "number": 2,
       "half": "harder",
-      "asking": "Plug $x_0 = 3$, $f(3) = 3^3 - 30 = -3$, and $f'(3) = 3(3^2) = 27$ into Newton's formula $x_1 = x_0 - \\frac{f(x_0)}{f'(x_0)}$.",
+      "asking": "Starting at $x_0 = 3$, compute one step $x_1 = x_0 - \\frac{f(x_0)}{f'(x_0)}$ for $f(x) = x^3 - 30$, write $x_1$ as a simplified fraction, and check by cubing it on a calculator.",
       "statement": "<p>Starting at $x_0 = 3$, use one iteration of Newton’s method to approximate the root of $f(x) = x^3 - 30$. Express your answer as a simplified fraction. Then, check that you’re on the right path by cubing your answer with a calculator.</p>",
       "stage": null,
       "oldExam": false
@@ -64,7 +64,7 @@
       "id": "10-q5",
       "number": 5,
       "half": "harder",
-      "asking": "Compute $x_1$ and $x_2$ starting at $x_0 = 2$ for $f(x) = x^3 - 12x + 15$, leaving $x_2$ in calculator-ready form.",
+      "asking": "Pick a starting guess $x_0$ near $2$ where $f'(x_0) \\ne 0$ (note $f'(2) = 0$ would divide by zero!), then compute $x_1$ and $x_2$ for $f(x) = x^3 - 12x + 15$, leaving $x_2$ in calculator-ready form.",
       "statement": "<p>Use two iterations of Newton’s method to approximate a root of the function</p>$$f(x) = x^3 - 12x + 15$$<p>close to $x = 2$. Leave your answer in calculator-ready form.</p>",
       "stage": null,
       "oldExam": false
@@ -82,7 +82,7 @@
       "id": "10-exam-2024-10",
       "number": 7,
       "half": "harder",
-      "asking": "The root of $x^3 - 2 = 0$ sits between two integers. Decide which of those integers is the closer start, and say why, before you iterate.",
+      "asking": "The root of $x^3 - 2 = 0$ sits between two consecutive integers. Find those two integers, decide which one is likely closer to the root, and explain why.",
       "statement": "<p>December 2024 final. We want a rational approximation of $\\sqrt[3]{2}$, thought of as a solution of $x^3 - 2 = 0$. Starting from an integer, find consecutive integers that bracket the root. Which one is likely closer, and why?</p>",
       "stage": null,
       "oldExam": true

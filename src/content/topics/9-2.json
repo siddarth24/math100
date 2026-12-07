@@ -21,7 +21,7 @@
       "title": "Linear Approximation",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=AorDyDOZNMA",
-      "watchFor": "Shows how the tangent line $L(x) = f(a) + f'(a)(x - a)$ estimates values of $f(x)$ near $x = a$ (with the chapter overview in 3Blue1Brown at https://www.youtube.com/watch?v=3d6DsjIBzJ4)."
+      "watchFor": "Shows how the tangent line $L(x) = f(a) + f'(a)(x - a)$ estimates values of $f(x)$ near $x = a$."
     }
   ],
   "slowWalkthrough": [

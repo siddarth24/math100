@@ -8,7 +8,7 @@
   "flavour": "all",
   "goal": "Differentiate the six trig functions ($\\sin, \\cos, \\tan, \\sec, \\csc, \\cot$) and use them to find tangent lines and horizontal peaks on wave graphs.",
   "beforeThis": {
-    "skill": "Memory hook: thethree \"co-\" functions ($\\cos x, \\cot x, \\csc x$) are the exact three whose derivatives pick up a minus sign!",
+    "skill": "Memory hook: the three \"co-\" functions ($\\cos x, \\cot x, \\csc x$) are the exact three whose derivatives pick up a minus sign!",
     "links": [
       {
         "label": "Precalculus: Trigonometry and unit circle",
@@ -21,7 +21,7 @@
       "title": "The Derivative of Trigonometric Functions",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=QDKj-E-ICPo",
-      "watchFor": "Covers the derivatives of all six trig functions (with geometric intuition in 3Blue1Brown at https://www.youtube.com/watch?v=S0_qX4VJhMQ)."
+      "watchFor": "Covers the derivatives of all six trig functions."
     }
   ],
   "slowWalkthrough": [

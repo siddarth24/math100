@@ -27,7 +27,7 @@
       "title": "Taylor's Remainder Theorem",
       "creator": "Organic Chemistry Tutor",
       "url": "https://www.youtube.com/watch?v=lY0LzJXTgeo",
-      "watchFor": "Bounds the error by $\\left|\\dfrac{f^{(n+1)}(z)}{(n+1)!}(x - c)^{n+1}\\right|$ on an interval between the center and $x$."
+      "watchFor": "Bounds the error by $\\left|\\dfrac{f^{(n+1)}(c)}{(n+1)!}(x - a)^{n+1}\\right|$ for some $c$ between the center $a$ and $x$."
     }
   ],
   "slowWalkthrough": [

@@ -5,7 +5,7 @@
   "shortTitle": "Asymptotes",
   "group": "limits",
   "order": 4,
-  "flavour": "all",
+  "flavour": "B",
   "goal": "Use limits at $0$ and $\\infty$ to read biological reaction curves (like Michaelis–Menten and Hill equations) and find their maximum speed and half-saturation point.",
   "beforeThis": {
     "skill": "Quick check: to see how a reaction behaves at tiny concentrations, plug in $x \\approx 0$; to find its top speed (horizontal asymptote), let $x \\to \\infty$.",
@@ -43,7 +43,7 @@
       "id": "2.2-q1",
       "number": 1,
       "half": "harder",
-      "asking": "Explain in plain terms and with a limit what happens to the reaction speed $v$ for large concentrations $x$, find the limiting speed, and evaluate $v$ at $x = k_n$.",
+      "asking": "Explain in plain terms and with a limit what happens to the reaction speed $v$ for large concentrations $x$, find the limiting speed, evaluate $v$ at $x = k_n$, and explain why $k_n$ is called the half-max concentration.",
       "statement": "<p>Consider the Michaelis-Menten kinetics where the speed of an enzyme-catalyzed reaction is given by $v = \\dfrac{Kx}{k_n + x}$.</p><ol type=\"a\"><li>Explain the statement that “when $x$ is large there is a horizontal asymptote” and find the value of $v$ to which that asymptote approaches.</li><li>Determine the reaction speed when $x = k_n$ and explain why the constant $k_n$ is sometimes called the “half-max” concentration.</li></ol>",
       "stage": null,
       "oldExam": false

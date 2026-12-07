@@ -4,7 +4,7 @@
   "title": "Implicit differentiation",
   "shortTitle": "Implicit diff",
   "group": "computing-derivatives",
-  "order": 16,
+  "order": 15,
   "flavour": "all",
   "goal": "Find the slope $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$ of a curve when $x$ and $y$ are tangled together in an equation (like a circle $x^2 + y^2 = 25$) without solving for $y$ first.",
   "beforeThis": {
@@ -119,7 +119,7 @@
       "number": 19,
       "stage": 3,
       "half": "harder",
-      "asking": "Find all $x$-values where the tangent slope $\\mathrm{d}y/\\mathrm{d}x$ on the circle $x^2 + y^2 = 1$ equals a tangent slope on the ellipse $x^2 + 3y^2 = 1$.",
+      "asking": "Find all $x$-values where the tangent slope $\\mathrm{d}y/\\mathrm{d}x$ on the circle $x^2 + y^2 = 1$ equals a tangent slope on the ellipse $x^2 + 3y^2 = 1$, and don't forget to check points where both curves have vertical tangents ($\\mathrm{d}y/\\mathrm{d}x$ undefined).",
       "statement": "<p>For what values of $x$ do the circle $x^2 + y^2 = 1$ and the ellipse $x^2 + 3y^2 = 1$ have parallel tangent lines?</p>",
       "oldExam": false
     },

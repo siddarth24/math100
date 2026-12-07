@@ -116,7 +116,7 @@
       "number": 9,
       "stage": 2,
       "half": "harder",
-      "asking": "Find the intercepts $X = (x_0, 0)$ and $Y = (0, y_0)$ so that the hypotenuse $XY$ is tangent to the quarter-circle $x^2 + y^2 = 1$ in the first quadrant and the area of $\\triangle XOY$ is minimized.",
+      "asking": "Find the intercepts $X = (x_0, 0)$ and $Y = (0, y_0)$ so that $\\triangle XOY$ contains the first-quadrant unit circle (justify property (i) carefully!) and has the smallest possible area.",
       "statement": "<p>Find a point $X$ on the positive $x$-axis and a point $Y$ on the positive $y$-axis such that (taking $O = (0, 0)$)</p><ol type=\"i\"><li>The triangle $XOY$ contains the first quadrant portion of the unit circle $x^2 + y^2 = 1$ and</li><li>the area of the triangle $XOY$ is as small as possible.</li></ol><p>A complete and careful mathematical justification of property (i) is required.</p>",
       "oldExam": true
     },
@@ -158,7 +158,7 @@
       "number": 13,
       "stage": 2,
       "half": "harder",
-      "asking": "First find the dimensions $(x, y, z)$ in terms of $A$ and $p$ that maximize the open-top pan's volume when $y = px$, and then optimize over $p$ to find the best ratio $p$ and dimensions.",
+      "asking": "First find the dimensions $(x, y, z)$ in terms of $A$ and $p$ that maximize the open-top pan's volume when $y = px$ (proving it's a max), then optimize over $p$ and prove your final dimensions maximize capacity.",
       "statement": "<p>Consider an open-top rectangular baking pan with base dimensions $x$ centimetres by $y$ centimetres and height $z$ centimetres that is made from $A$ square centimetres of tin plate. Suppose $y = px$ for some fixed constant $p$.</p><ol type=\"a\"><li>Find the dimensions of the baking pan with the maximum capacity (i.e., maximum volume). Prove that your answer yields the baking pan with maximum capacity. Your answer will depend on the value of $p$.</li><li>Find the value of the constant $p$ that yields the baking pan with maximum capacity and give the dimensions of the resulting baking pan. Prove that your answer yields the baking pan with maximum capacity.</li></ol>",
       "oldExam": true
     },
@@ -185,7 +185,7 @@
       "number": 16,
       "stage": 3,
       "half": "harder",
-      "asking": "The total surface area, including the top and bottom, is a fixed positive number $A$. The radius can be any positive number. Does the volume have a largest value? A smallest value?",
+      "asking": "The total surface area, including the top and bottom, is a fixed positive number $A$, which limits the radius to $0 < r < \\sqrt{A/(2\\pi)}$ (since $h > 0$). Does the volume have a largest value? A smallest value?",
       "statement": "<p>December 2024 final. A cylinder has total surface area $A$, including both its top and bottom. What is the largest possible volume it can enclose? What is the smallest possible volume? Your answers may depend on $A$.</p>",
       "oldExam": true
     }

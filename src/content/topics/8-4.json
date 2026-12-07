@@ -8,7 +8,7 @@
   "flavour": "all",
   "goal": "Tackle full exam-style optimization problems across geometry, physics, economics, and biology—and justify why your critical point is truly the global best.",
   "beforeThis": {
-    "skill": "To prove your answer is the global max/min, either compare outputs at the endpoints of $[a, b]$ or show $f'(x)$ goes $+$ then $-$ (for a max) across your whole interval.",
+    "skill": "To prove your answer is the global max/min, either compare outputs at all critical/singular points and endpoints of $[a, b]$ or show $f'(x)$ goes $+$ then $-$ (for a max) across your whole interval.",
     "links": [
       {
         "label": "Precalculus: Geometry and quadratic functions",
@@ -65,7 +65,7 @@
       "number": 14,
       "half": "harder",
       "asking": "Find the temperature $T \\in [0, 30]$ (in $^\\circ\\text{C}$) that minimizes the volume $V(T)$ of a fixed mass of water, thereby maximizing its density.",
-      "statement": "<p><strong>Water and ice.</strong> Why does ice float on water? Because the density of ice is lower! In fact, water is the only common liquid whose maximal density occurs above its freezing temperature. This phenomenon favours the survival of aquatic life by preventing ice from forming at the bottoms of lakes. According to the Handbook of Chemistry and Physics, a mass of water that occupies one liter at $0^\\circ\\text{C}$ occupies a volume (in liters) of</p>$$V = -aT^3 + bT^2 - cT + 1$$<p>at $T^\\circ\\text{C}$ where $0 \\le T \\le 30$ and where the coefficients are</p>$$a = 6.79 \\times 10^{-8}, \\quad b = 8.51 \\times 10^{-6}, \\quad c = 6.42 \\times 10^{-5}.$$<p>Find the temperature between $0^\\circ\\text{C}$ and $30^\\circ\\text{C}$ at which the density of water is the greatest. (Hint: maximizing the density is equivalent to minimizing the volume. Why is this?).</p>",
+      "statement": "<p><strong>Water and ice.</strong> Why does ice float on water? Because the density of ice is lower! In fact, water is the only common liquid whose maximal density occurs above its freezing temperature. This phenomenon favours the survival of aquatic life by preventing ice from forming at the bottoms of lakes. According to the Handbook of Chemistry and Physics, a mass of water that occupies one liter at $0^\\circ\\text{C}$ occupies a volume (in liters) of</p>$$V = -aT^3 + bT^2 - cT + 1$$<p>at $T^\\circ\\text{C}$ where $0 \\le T \\le 30$ and where the coefficients are</p>$$a = 6.79 \\times 10^{-8}, \\quad b = 8.51 \\times 10^{-6}, \\quad c = 6.42 \\times 10^{-5}.$$<p>Find the temperature between $0^\\circ\\text{C}$ and $30^\\circ\\text{C}$ at which the density of water is the greatest. (Hint: maximizing the density is equivalent to minimizing the volume. Why is this?)</p>",
       "stage": null,
       "oldExam": false
     },
@@ -74,7 +74,7 @@
       "number": 20,
       "half": "harder",
       "asking": "Explain the parabolic shape of the logistic growth rate $R(N) = rN(1 - N/K)$ and show using the sign of $R'(N)$ that $N = K/2$ maximizes the growth rate.",
-      "statement": "<p><strong>Logistic growth.</strong> Consider a fish population whose density (individuals per unit area) is $N$, and suppose this fish population grows logistically, so that the rate of growth $R$ satisfies</p>$$R(N) = rN(1 - N/K)$$<p>where $r$ and $K$ are positive constants.</p><ol type=\"a\"><li>Sketch $R$ as a function of $N$ or explain Figure 8.2.</li><li>Use a first derivative test to justify the claim that $N = K/2$ is a local maximum for the function $G(N)$.</li></ol>",
+      "statement": "<p><strong>Logistic growth.</strong> Consider a fish population whose density (individuals per unit area) is $N$, and suppose this fish population grows logistically, so that the rate of growth $R$ satisfies</p>$$R(N) = rN(1 - N/K)$$<p>where $r$ and $K$ are positive constants.</p><ol type=\"a\"><li>Sketch $R$ as a function of $N$ or explain Figure 8.2.</li><li>Use a first derivative test to justify the claim that $N = K/2$ is a local maximum for the growth rate $R(N)$ (labeled $G$ on Figure 8.2).</li></ol>",
       "figures": [
         {
           "src": "/figures/8.4-q20.png",
@@ -89,7 +89,7 @@
       "number": 21,
       "half": "harder",
       "asking": "Find the non-zero fish density $N$ (in terms of $r, K, q, E$) at which the logistic growth rate $R(N)$ equals the harvesting rate $h(N) = qEN$.",
-      "statement": "<p><strong>Logistic growth with harvesting.</strong> Consider a fish population of density $N$ growing logistically, i.e. with rate of growth $R(N) = rN(1 - N/K)$ where $r$ and $K$ are positive constants. The rate of harvesting (i.e. removal) of the population is</p>$$h(N) = qEN$$<p>where $E$, the effort of the fishermen, and $q$, the catchability of this type of fish, are positive constants. At what density of fish does the growth rate exactly balance the harvesting rate? This density is called the maximal sustainable yield: MSY.</p>",
+      "statement": "<p><strong>Logistic growth with harvesting.</strong> Consider a fish population of density $N$ growing logistically, i.e. with rate of growth $R(N) = rN(1 - N/K)$ where $r$ and $K$ are positive constants. The rate of harvesting (i.e. removal) of the population is</p>$$h(N) = qEN$$<p>where $E$, the effort of the fishermen, and $q$, the catchability of this type of fish, are positive constants. At what density of fish does the growth rate exactly balance the harvesting rate? (Note: the text refers to this equilibrium density as the \"maximal sustainable yield: MSY\", though strictly it is the sustainable density for effort $E$, while MSY is the maximum harvest rate.)</p>",
       "stage": null,
       "oldExam": false
     },

@@ -32,6 +32,7 @@
     }
   ],
   "staged": true,
+  "practiceNote": "Questions 25–28 are short warm-up exercises added before the CLP Section 5 problems.",
   "questions": [
     {
       "id": "5-simple-circle",
@@ -83,7 +84,7 @@
       "number": 7,
       "stage": 2,
       "half": "harder",
-      "asking": "Find the rate (in miles per hour) at which the distance between Ship A and Ship B is changing at that instant.",
+      "asking": "Find the rate (in miles per hour) at which the distance between Ship $A$ and Ship $B$ is changing at that instant.",
       "statement": "<p>Ship $A$ is $400$ miles directly south of Hawaii and is sailing south at $20$ miles/hour. Ship $B$ is $300$ miles directly east of Hawaii and is sailing west at $15$ miles/hour. At what rate is the distance between the ships changing?</p>",
       "oldExam": true
     },
@@ -130,7 +131,7 @@
       "figures": [
         {
           "src": "/figures/5-q11.png",
-          "alt": "Diagram of a 5 m long prism tank of vertical height 1.25 m. The trapezoidal front face has a bottom horizontal base divided into two 3 m segments (total bottom width 6 m), a vertical left wall overhanging by 1 m at the top, and a slanted right wall rising over a 3 m horizontal run."
+          "alt": "Diagram of a 5 m long prism tank of vertical height 1.25 m. The trapezoidal front face has a bottom horizontal base divided into two 3 m segments (total bottom width 6 m), a slanted left wall leaning outward by 1 m at the top over the 1.25 m vertical rise, and a slanted right wall rising inward over a 3 m horizontal run."
         }
       ],
       "oldExam": false
@@ -227,7 +228,7 @@
       "number": 22,
       "stage": 3,
       "half": "harder",
-      "asking": "Use the equations of the quadrilateral's bottom and top edges to find the speed of the moving point at $(0, -2)$ and at $(0, 2)$.",
+      "asking": "Use the equations of the quadrilateral's bottom and top edges to find the speed of the moving point at $(0, -2)$, and at $(0, 2)$ find both $\\mathrm{d}y/\\mathrm{d}t$ and the speed of the point.",
       "statement": "<p>A point is moving in the $xy$-plane along the quadrilateral shown below.</p><ol type=\"a\"><li>When the point is at $(0, -2)$, it is moving to the right. An observer stationed at the origin must turn at a rate of one radian per second to keep looking directly at the point. How fast is the point moving?</li><li>When the point is at $(0, 2)$, its $x$-coordinate is increasing at a rate of one unit per second. How fast is its $y$-coordinate changing? How fast is the point moving?</li></ol>",
       "figures": [
         {

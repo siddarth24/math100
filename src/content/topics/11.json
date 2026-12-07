@@ -8,7 +8,7 @@
   "flavour": "AB",
   "goal": "Understand differential equations—equations that describe how fast a quantity grows or decays—check candidate solutions, and find where a system settles down (steady states).",
   "beforeThis": {
-    "skill": "Remember: the solution to a differential equation is a whole function $y(t)$, not a single number. And a \"steady state\" just means the flat value of $y$ where $\\frac{\\mathrm{d}y}{\\mathrm{d}t} = 0$.",
+    "skill": "Remember: the solution to a differential equation is a whole function $y(t)$, not a single number. Without integrals, $y' = ky \\implies y(t) = Ce^{kt}$, and for $y' = k(y - A)$ shift to $u = y - A$ to get $y(t) = A + Ce^{kt}$. A \"steady state\" is the flat value of $y$ where $\\frac{\\mathrm{d}y}{\\mathrm{d}t} = 0$.",
     "links": [
       {
         "label": "Precalculus: Exponentials and logarithms",

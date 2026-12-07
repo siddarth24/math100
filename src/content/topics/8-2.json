@@ -6,7 +6,7 @@
   "group": "optimization",
   "order": 24,
   "flavour": "all",
-  "goal": "Find the absolute highest and lowest values of a continuous function on a closed interval $[a, b]$ by testing critical points, sharp corners, and both endpoints.",
+  "goal": "Find the absolute highest and lowest values of a continuous function on a closed interval $[a, b]$ by testing critical points, singular points (sharp corners or cusps), and both endpoints.",
   "beforeThis": {
     "skill": "Don't forget the endpoints! On a closed interval $[a, b]$, the highest or lowest value very often happens right at the left edge $x = a$ or right edge $x = b$.",
     "links": [
@@ -22,13 +22,6 @@
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=6zqrFILyVbI",
       "watchFor": "Demonstrates finding global extrema by comparing critical points against interval endpoints."
-    }
-  ],
-  "slowWalkthrough": [
-    {
-      "title": "Calculus 1 Lecture 3.7: Optimization; Max/Min Application Problems",
-      "creator": "Professor Leonard",
-      "url": "https://www.youtube.com/watch?v=SWZcq_biZLw"
     }
   ],
   "staged": true,

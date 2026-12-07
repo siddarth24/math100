@@ -21,7 +21,7 @@
       "title": "The Product and Quotient Rules",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=O6m9rtIGxUM",
-      "watchFor": "Walks through why product and quotient derivatives take their two-term forms (see also 3Blue1Brown's visual picture at https://www.youtube.com/watch?v=YG15m2VwSjA)."
+      "watchFor": "Walks through why product and quotient derivatives take their two-term forms."
     },
     {
       "title": "Power, Constant Multiple, and Sum & Difference Derivative Rules",
@@ -80,7 +80,7 @@
       "number": 7,
       "stage": 2,
       "half": "first",
-      "asking": "Rewrite $\\sqrt{x}$ as $x^{1/2}$, then either use the product rule $(fg)' = f'g + fg'$ or FOIL the brackets first and use the power rule.",
+      "asking": "Rewrite $\\sqrt{x}$ as $x^{1/2}$, then apply the product rule $(fg)' = f'g + fg'$.",
       "statement": "<p>Use the product rule to differentiate $f(x) = (2x + 5)(8\\sqrt{x} - 9x)$.</p>",
       "oldExam": false
     },

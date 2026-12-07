@@ -62,7 +62,7 @@
       "number": 3,
       "stage": 1,
       "half": "first",
-      "asking": "Think of $f(x) = x^4$ at $x = 0$: even if $f''(c) = 0$, the graph only has an inflection point if $f''(x)$ actually switches sign ($+$ to $-$ or $-$ to $+$) across $c$!",
+      "asking": "Check whether $f''(3) = 0$ is enough by itself to guarantee an inflection point at $x = 3$, or if $f''(x)$ must also change sign.",
       "statement": "<p>Suppose $f(x)$ is a function whose second derivative exists and is continuous for all real numbers. True or false: if $f''(3) = 0$, then $x = 3$ is an inflection point of $f(x)$.</p>",
       "oldExam": false
     },

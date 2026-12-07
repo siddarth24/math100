@@ -21,7 +21,7 @@
       "title": "The Chain Rule",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=o-6GzqChpJs",
-      "watchFor": "Shows how to peel outside-in layers of a composite function (paired with 3Blue1Brown's visual picture at https://www.youtube.com/watch?v=YG15m2VwSjA)."
+      "watchFor": "Shows how to peel outside-in layers of a composite function."
     }
   ],
   "slowWalkthrough": [
@@ -110,7 +110,7 @@
       "number": 15,
       "stage": 2,
       "half": "first",
-      "asking": "Find the height $y(\\pi/4)$ and the chain-rule slope $y'(\\pi/4)$ at $x = \\pi/4$, then put them into $y = y_0 + m(x - \\pi/4)$.",
+      "asking": "Simplify with $\\tan^2 x + 1 = \\sec^2 x$ first (or differentiate directly), then find $y(\\pi/4)$ and $y'(\\pi/4)$ and plug into $y = y_0 + m(x - \\pi/4)$.",
       "statement": "<p>Find the tangent line to the curve $y = (\\tan^2 x + 1)\\cos^2 x$ at the point $x = \\dfrac{\\pi}{4}$.</p>",
       "oldExam": false
     },

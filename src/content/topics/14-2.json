@@ -18,7 +18,7 @@
   },
   "seeIt": [
     {
-      "title": "Contour Plots & Functions of Two Variables",
+      "title": "Functions of Two Variables & 3D Graphs",
       "creator": "Dr. Trefor Bazett",
       "url": "https://www.youtube.com/watch?v=acdX4YamDtU",
       "watchFor": "Shows how a function $z = f(x, y)$ maps a 2D domain in the $xy$-plane to a 3D surface and level curves."
@@ -42,7 +42,7 @@
       "figures": [
         {
           "src": "/figures/14.2-q2.png",
-          "alt": "Two side-by-side graphs on the domain [-1, 1]: on the left, y = f(x) oscillates between a minimum of -10 and a maximum of 10, passing through (0, 0); on the right, y = g(x) is a upper semicircle on [-1, 1] ranging from y = 0 at x = -1 and x = 1 up to y = 1 at x = 0."
+          "alt": "Two side-by-side graphs on the domain [-1, 1]: on the left, y = f(x) oscillates between a minimum of -10 and a maximum of 10, passing through (0, 0); on the right, y = g(x) is an upper semicircle on [-1, 1] ranging from y = 0 at x = -1 and x = 1 up to y = 1 at x = 0."
         }
       ],
       "oldExam": false

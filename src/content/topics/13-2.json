@@ -43,7 +43,7 @@
       "id": "13.2-q2",
       "number": 2,
       "half": "harder",
-      "asking": "Interpret the signup and expiration terms, show $\\mathrm{d}(y_1 + y_2)/\\mathrm{d}t = 0$, substitute $y_1 = P - y_2$ to get a single equation for $y_2$, and find the condition on $P, a, b$ for the app to succeed.",
+      "asking": "Interpret the signup and expiration terms (and find $b$ from the 1-month half-life), show $\\mathrm{d}(y_1 + y_2)/\\mathrm{d}t = 0$, substitute $y_1 = P - y_2$ to get a single equation for $y_2$, and find the condition on $P, a, b$ for the app to succeed.",
       "statement": "<p><strong>Social media.</strong> Sally Sweetstone has invented a new social media App called HeadSpace, which instantly matches compatible mates according to their changing tastes and styles. Users hear about the App from one another by word of mouth and sign up for an account. The account expires randomly, with a half-life of $1$ month. Suppose $y_1(t)$ are the number of individuals who are not subscribers and $y_2(t)$ are the number of subscribers at time $t$. The following model has been suggested for the evolving subscriber population</p>$$\\frac{\\mathrm{d}y_1}{\\mathrm{d}t} = by_2 - ay_1 y_2, \\qquad \\frac{\\mathrm{d}y_2}{\\mathrm{d}t} = ay_1 y_2 - by_2.$$<ol type=\"a\"><li>Explain the terms in the equation. What is the value of the constant $b$?</li><li>Show that the total population $P = y_1(t) + y_2(t)$ is constant.<br/><em>Note:</em> this is a conservation statement.</li><li>Use the conservation statement to eliminate $y_1$. Then analyze the differential equation you obtain for $y_2$.</li><li>Use your model to determine whether this newly launched social media will be successful or whether it will go extinct.</li></ol>",
       "stage": null,
       "oldExam": false
@@ -52,7 +52,7 @@
       "id": "13.2-q3",
       "number": 3,
       "half": "harder",
-      "asking": "Explain why two molecules of $A$ per molecule of $B$ produce the factor of $2$ in the rate equations and conserved mass $M = a + 2b$, then eliminate $b$ to find the steady state of the reaction.",
+      "asking": "Explain why two molecules of $A$ per molecule of $B$ produce the factor of $2$ and show $M = a + 2b$ is constant, then eliminate $b$ to find steady states and explain the system's behaviour.",
       "statement": "<p><strong>A bimolecular reaction.</strong> Two molecules of $A$ can react to form a new chemical, $B$. The reaction is reversible so that $B$ also continually decays back into $2$ molecules of $A$. The differential equation model proposed for this system is</p>$$\\frac{\\mathrm{d}a}{\\mathrm{d}t} = -\\mu a^2 + 2\\beta b, \\qquad \\frac{\\mathrm{d}b}{\\mathrm{d}t} = \\frac{\\mu}{2}a^2 - \\beta b,$$<p>where $a(t), b(t) > 0$ are the concentrations of the two chemicals.</p><ol type=\"a\"><li>Explain the factor $2$ that appears in the differential equations and the conservation statement. Show that the total mass $M = a(t) + 2b(t)$ is constant.</li><li>Use the techniques in this chapter to investigate what happens in this chemical reaction, to find any steady states, and to explain the behaviour of the system.</li></ol>",
       "stage": null,
       "oldExam": false

@@ -83,12 +83,12 @@
       "number": 4,
       "stage": 2,
       "half": "first",
-      "asking": "Pick two grid points on the drawn tangent line and calculate rise over run ($\\Delta y / \\Delta x$) to estimate the slope at $x = 5$.",
+      "asking": "Sketch or visualize the tangent line to the curve at $x = 5$, pick two grid points on that tangent line, and calculate rise over run ($\\Delta y / \\Delta x$) to estimate its slope.",
       "statement": "<p>Give your best approximation of the slope of the tangent line to the graph below at the point $x = 5$.</p>",
       "figures": [
         {
           "src": "/figures/3.2-q4.png",
-          "alt": "Grid showing a smooth increasing curve. Grid major units are marked at 1 and 5 on the x-axis and 1 on the y-axis, with 5 subdivisions per unit. At x = 5, the curve passes near y = 0.5 and rises steeply from about y = 0 at x = 4 to y = 2 at x = 6."
+          "alt": "Grid showing a smooth increasing curve. Grid major units are marked at 1 and 5 on the x-axis and 1 on the y-axis, with 5 subdivisions per unit. At x = 5, the curve passes near y = 1 and rises steeply from about y = -0.4 at x = 4 to y = 3 at x = 6."
         }
       ],
       "oldExam": false
